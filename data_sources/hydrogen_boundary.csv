@@ -1,18 +1,18 @@
-﻿item,coal_based_31_2,hydropower_7_1,source_and_scope
-原料开采或生产,已包含,无法确认,§2.1将原料生产列入框架；Fig.4(a)煤路径有原料阶段，水电路径未单列原料贡献
-原料运输,已包含,无法确认,§2.1将原料运输列入框架；Fig.4(a)煤路径有原料运输，水电路径未单列贡献
-制氢过程,已包含,已包含,煤气化；以水电作可再生电力示例的水电解
-工艺电力,已包含,已包含,§2.3.1.2及§3.1；路线电力清单未完整公开
-氢气净化/分离,无法确认,无法确认,§2.3.1.2说明分离与89%回收率，未逐路径披露何者套用
-氢气压缩,已包含,已包含,§2.3.1.2按生产路径压力差估算运输相关压缩
-液化,明确未包含,明确未包含,现状默认20 MPa气态车运，液运为未来备选
-独立储氢环节,文献未说明,文献未说明,未单独拆分
-氢气运输,已包含,已包含,标准模式20 MPa气体柴油车运；Fig.4(a) fuel transportation
-加氢站压缩,文献未说明,文献未说明,与运输相关压缩不等于已确认站内压缩
-预冷,文献未说明,文献未说明,无独立清单
-终端加注能耗,文献未说明,文献未说明,总体称WTP；未逐项拆出
-氢气损失,已包含,已包含,供应链假定泄漏2%；没有将H₂列入三种GWP气体
-设备制造及基础设施建设,无法确认,无法确认,§2.3.3另算车辆与设施；Fig.4未单列制氢设备或基础设施；整车制造属于单独车辆周期
-车辆使用与制造,明确未包含,明确未包含,Fig.4是供氢指标，整车和PTW见其他图
-气体覆盖,已包含,已包含,CO₂、CH₄、N₂O；依据AR6转为CO₂e
-GWP时间尺度,无法确认,无法确认,正文说明AR6，§3.2给CH₄约27倍，符合100年尺度特征；未找到明确写出100年或因子完整表
+system_component,coal_gasification_factor_31_2,hydropower_electrolysis_factor_7_1,source_evidence_and_scope
+Feedstock production,Included in the WTP framework,Not separately resolved for this pathway,The source describes feedstock production in its WTP framework; pathway-specific contribution is not separately itemized for hydropower electrolysis.
+Feedstock transport,Included in the WTP framework,Not separately resolved for this pathway,The source describes feedstock transport in its WTP framework; pathway-specific contribution is not separately itemized for hydropower electrolysis.
+Hydrogen production,Included: coal gasification,Included: water electrolysis powered by hydropower,Pathways are identified in the source methodology.
+Process electricity,Included,Included,Electricity use is represented in the hydrogen production pathway.
+Purification or separation,Process described; pathway-specific allocation not reported,Process described; pathway-specific allocation not reported,Source reports separation and an 89% recovery rate without detailing its allocation to each pathway.
+Supply-chain compression,Included as pressure-related compression,Included as pressure-related compression,Compression is estimated from production and delivery pressure differences.
+Liquefaction,Excluded from the default case,Excluded from the default case,Default delivery is compressed gaseous hydrogen at 20 MPa; liquid transport is described as a future option.
+Separate hydrogen storage,Not separately specified,Not separately specified,No separate storage-stage inventory is identified for these factors.
+Road transport,Included,Included,Default case uses 20 MPa gaseous-hydrogen trucks and a 50 km production-to-refueling-station distance.
+Refueling-station compression,Not separately specified,Not separately specified,Transport-related compression does not establish a separate station-compression inventory.
+Precooling,Not separately specified,Not separately specified,No separate precooling inventory is reported for these factors.
+Terminal dispensing energy,Not separately specified,Not separately specified,"The WTP boundary is described, but dispensing energy is not separately itemized."
+Hydrogen loss,Included as a 2% leakage assumption,Included as a 2% leakage assumption,Source leakage assumption.
+Production equipment and infrastructure,Not separately identified,Not separately identified,The supply-factor inventory does not separately identify production-equipment or infrastructure construction.
+Vehicle manufacture and use,Outside the supply-factor boundary,Outside the supply-factor boundary,These factors describe hydrogen supply; vehicle-cycle stages are treated separately.
+Greenhouse-gas coverage,"CO2, CH4, and N2O aggregated as CO2e","CO2, CH4, and N2O aggregated as CO2e",Source applies IPCC AR6 global-warming potentials; the reviewed text does not specify the GWP time horizon.
+GWP time horizon,Not specified in the reviewed source text,Not specified in the reviewed source text,The paper identifies IPCC AR6 global-warming potentials but does not state the time horizon in the reviewed description.

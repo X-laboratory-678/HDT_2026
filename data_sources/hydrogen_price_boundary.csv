@@ -1,10 +1,11 @@
-﻿item,grey_51,green_77,scope
-制氢路径,文献未说明,ICCT采用直接接入可再生电源的电解；模型使用太阳能和风能成本及容量因子,不能把价格与Fig.4的煤/水电绑定
-研究地区,中国20省站点均值,上海；北京对照约94,地区不一致
-参考年份,2024-05-31,2020（ICCT Table 22）,年份不一致
-生产成本,无法由站价分解,Xu二手文字称production price,与ICCT站端口径有冲突
-终端价格,站端调查均价,ICCT Table 22无补贴站端模型成本,终端观测值与建模估计口径不同
-调质、压缩、运输及储存,文献未逐项说明,包括管输及站端成本，调质、压缩、独立储存未按环节单列,不可自行填补
-加氢站资本、运营维护,站价未分项,站成本与运营纳入；建设补助影响模型结果，资本与O&M金额未分列,本地Xu不提供分项
-补贴,51均值是否扣除补贴未说明,76.8为无补贴，69.2为当时政策支持情景,原表各行已核对
-项目成本公式,途中加注量×51,途中加注量×77,约33.8 kg/路线初始库存净消耗的购氢成本未纳入历史UEC
+price_setting,51_CNY_per_kg_scenario,77_CNY_per_kg_scenario,interpretation
+Reference publication,"Hu et al. (2024), Energies 17(16), 3936; DOI 10.3390/en17163936","Mao et al. (2021), ICCT Table 22, cited by Xu et al. (2025); official ICCT report https://theicct.org/publication/total-cost-of-ownership-for-heavy-trucks-in-china-battery-electric-fuel-cell-and-diesel-trucks/","Published context for representative model fuel-price inputs; project configuration does not record a parameter-level citation."
+Hydrogen pathway,"Not distinguished in the 20-province station survey","Mao's Shanghai cost model concerns green hydrogen supplied by direct connection to renewable power","The two price settings are not validated pathway-specific observed prices and are not paired automatically with the emission pathways."
+Geography,"Average for hydrogen stations surveyed across 20 Chinese provinces","Shanghai; Beijing is also reported as a comparison at about 94 CNY/kg","Geographies differ."
+Reference year,"Figure 7 data dated 31 May 2024","Shanghai 2020 scenario in Table 22","Reference years differ."
+Observed or modeled basis,"Surveyed hydrogen-station average","Modeled at-the-pump cost without financial support: 76.8 CNY/kg, rounded to 77","Hu reports a station-price average; Mao reports a modeled retail-side cost."
+Production and supply cost,"Not separable from the reported station-price average","Model includes production, transmission, and refueling costs; individual stages are not separately priced","Xu describes approximately 77 CNY/kg as a production price, while the cited ICCT source identifies an at-the-pump model cost."
+"Compression, storage, and delivery","Not itemized in the survey result","Supply and station costs are modeled; individual compression and independent storage values are not itemized in Table 22","Stage-specific values are not available from these headline prices."
+Station capital and operation,"Not separately reported","Station costs are included in the modeled at-the-pump cost; capital and operating amounts are not separately itemized","The selected price alone does not expose a station cost breakdown."
+Subsidy treatment,"Not specified for the survey average","76.8 CNY/kg is the no-financial-support scenario; the report also gives a supported scenario","Only the 76.8 CNY/kg no-support setting is the contextual match to 77."
+Model fuel-cost calculation,"En-route hydrogen refueling mass multiplied by 51 CNY/kg","En-route hydrogen refueling mass multiplied by 77 CNY/kg","These are saved UEC fuel-cost inputs; initial onboard hydrogen consumption is not assigned a separate purchase charge."

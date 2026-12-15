@@ -1,10 +1,10 @@
-# Reference Python 3.11.7. Solver pins from the G2 runtime record.
+# Reference runtime: Python 3.11.7. Solver package versions from the G2 runtime record.
 pyomo==6.11.0
 highspy==1.16.0
-# Recorded for the economic sensitivity runs. Check compatibility in a clean environment.
+# Numeric and tabular-analysis packages used in the study analyses.
 numpy==2.4.6
 pandas==3.1.1
-# Versions unconfirmed in the study records
+# Additional libraries for plotting, spreadsheet input, image, and PDF processing.
 matplotlib
 openpyxl
 Pillow
