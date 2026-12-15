@@ -1,0 +1,23 @@
+{
+  "Cap_kWh": 750,
+  "SOC0": 1,
+  "SOCmin": 0.2,
+  "e_per_km_kWh": 1.5,
+  "eta_ch": 0.95,
+  "v_kmh": 80,
+  "P_max_kW": 350,
+  "depart_hour0": 6,
+  "alpha": 0.5,
+  "batt_cost_per_km": 0.72,
+  "grid_cost_per_kWh": 0.158,
+  "cargo_loss_cost_total": 275.0,
+  "stop_cost_per_stop": 20.0,
+
+  "rest_min_hours": 0.5,
+  "max_drive_hours": 4.0,
+  "time_cost_per_hour": 80.0,
+
+  "battery_mfg_emission": 120.0,
+  "lifetime_km": 1000000.0,
+  "default_grid_emission": 0.578
+}

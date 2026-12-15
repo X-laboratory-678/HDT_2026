@@ -1,0 +1,36 @@
+﻿参数,符号,值,单位,进入容量修正OCP,来源,说明
+额定电池容量,Cap,750,kWh,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,充电后SOC受Cap约束
+初始SOC比例,SOC0,1,比例,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,固定初始SOC=SOC0×Cap
+最低SOC比例,SOCmin,0.2,比例,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,所有节点SOC下界
+基准能耗,e_base,1.5,kWh/km,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,按路线长度分档后修正
+充电效率,eta,0.95,比例,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,代码用于充电时间；电费公式未除以效率
+车速,v,80,km/h,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,路段行驶时间=路段距离/车速
+最大充电功率,Pmax,350,kW,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,充电时间系数=1/(eta×Pmax)
+出发时刻,t0,6,h，小时制,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,以06:00作为绝对模型时钟起点
+电池费用率,c_bat,0.72,元/km,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,最终UEC四项之一
+电网服务费用率,c_grid,0.158,元/kWh,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,乘模型电量q总和
+停靠惩罚,c_stop,20.0,元/次,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,进入优化目标，不进入最终UEC
+最短休息时长,Rmin,0.5,h,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,r=1时加在充电时长之外
+连续驾驶上限,Dmax,4.0,h,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,累计驾驶时间约束
+时间成本率,c_time,80.0,元/h,是,py/UECstation/truck.json；run_corrected_ocp.py:81-100,进入优化目标，不进入最终UEC
+路线里程,L,1188.40169087674,km,是,route/kml/g2京沪高速.csv；代码:73-103,由终点km_marker确定
+OCP候选节点数（含起终点）,N,21,节点,是,route/kml/g2京沪高速.csv,每60km布点，另含终点
+修正后分档载重,loss_tons,3.5,t,是,run_corrected_ocp.py:108-125,G2里程在1000-2000km区间
+载重损失费率,freight_rate,0.3,元/(t·km),是,run_corrected_ocp.py:108-125,硬编码参数
+单位增重能耗惩罚,e_penalty,0.04,kWh/(km·t),是,run_corrected_ocp.py:110-122,硬编码参数
+G2修正后能耗,e_adj,1.56,kWh/km,是,由truck.json及里程分档按代码公式得到,
+货运损失总成本,C_cargo,1247.821775420577,元/单程,是,run_corrected_ocp.py:124-125,固定项，按分档载重×运价×里程
+日均道路交通量,Total_Traffic,27500,车辆/日（文件未注明单位）,否,traffic_params.csv；Charging facilities.py:274-305,只进入独立的设施容量后处理
+货车比例,Truck_Ratio,0.38,比例,否,traffic_params.csv,只用于设施后处理
+2025渗透率,Penet_2025,0.25,比例,否,traffic_params.csv,只用于设施后处理
+2030渗透率,Penet_2030,0.5,比例,否,traffic_params.csv,只用于设施后处理
+2050渗透率,Penet_2050,0.9,比例,否,traffic_params.csv,只用于设施后处理
+走廊捕获率,Capture_Rate,0.2,比例,否,traffic_params.csv,只用于设施后处理
+2025假设电动重卡流量,N_EV_2025,522.5,辆/日,否,Charging facilities.py:287-305,Total_Traffic×Truck_Ratio×Penet×Capture_Rate；不进入OCP
+2030假设电动重卡流量,N_EV_2030,1045.0,辆/日,否,Charging facilities.py:287-305,Total_Traffic×Truck_Ratio×Penet×Capture_Rate；不进入OCP
+2050假设电动重卡流量,N_EV_2050,1881.0,辆/日,否,Charging facilities.py:287-305,Total_Traffic×Truck_Ratio×Penet×Capture_Rate；不进入OCP
+truck.json中的alpha,alpha,0.5,比例,否,py/UECstation/truck.json；run_corrected_ocp.py:81-100,存在于配置文件，但不被本OCP目标或约束读取
+truck.json中的cargo_loss_cost_total,cargo_loss_cost_total,275.0,元,否,py/UECstation/truck.json；run_corrected_ocp.py:81-100,存在于配置文件，但不被本OCP目标或约束读取
+truck.json中的battery_mfg_emission,battery_mfg_emission,120.0,kg CO2/kWh,否,py/UECstation/truck.json；run_corrected_ocp.py:81-100,存在于配置文件，但不被本OCP目标或约束读取
+truck.json中的lifetime_km,lifetime_km,1000000.0,km,否,py/UECstation/truck.json；run_corrected_ocp.py:81-100,存在于配置文件，但不被本OCP目标或约束读取
+truck.json中的default_grid_emission,default_grid_emission,0.578,kg CO2/kWh,否,py/UECstation/truck.json；run_corrected_ocp.py:81-100,存在于配置文件，但不被本OCP目标或约束读取

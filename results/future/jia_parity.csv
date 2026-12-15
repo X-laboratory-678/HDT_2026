@@ -1,0 +1,841 @@
+﻿走廊编号,运行方案,功能单位,路径,首次平价评价年份_离散样点,首次持续平价评价年份_离散样点,柴油排放基准,平价状态,检查年份,说明,OCP相对基线持续平价变化
+G1,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2040,2040,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2040,2040,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2040,2040,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2040,2040,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,推迟
+G4,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2040,2040,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2040,2040,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,vehicle-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,tonne-km,"Jia et al. (2024), yuce.csv figure-extracted approximation",2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,推迟
+G4,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,vehicle-km,Li S1,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,tonne-km,Li S1,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,vehicle-km,Li S1,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,tonne-km,Li S1,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,推迟
+G4,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,vehicle-km,Li S2,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,tonne-km,Li S2,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,vehicle-km,Li S2,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,tonne-km,Li S2,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,推迟
+G4,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,vehicle-km,Li S3,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,tonne-km,Li S3,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,vehicle-km,Li S3,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,tonne-km,Li S3,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,推迟
+G4,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,vehicle-km,Li S4,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,tonne-km,Li S4,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,vehicle-km,Li S4,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,tonne-km,Li S4,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G1,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G10,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G11,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G12,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G15,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G16,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G18,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G2,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G20,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G22,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G25,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G3,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G30,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G35,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G36,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,推迟
+G4,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G4,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G40,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G42,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G45,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G5,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G50,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G55,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G56,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G59,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G6,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G60,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G65,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,SOC-threshold baseline,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,vehicle-km,Li S5,2030,2030,1.018,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G7,capacity-corrected OCP,tonne-km,Li S5,2030,2030,0.038560606060606066,persistent_at_sampled_years,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G70,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G72,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G75,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G76,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G78,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G80,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,SOC-threshold baseline,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,vehicle-km,Li S5,2023,2023,1.018,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同
+G85,capacity-corrected OCP,tonne-km,Li S5,2023,2023,0.038560606060606066,already_competitive_2023,2023;2030;2040;2050;2060,仅按2023锚点及原始离散评价年份判断；未插值，不代表连续年度精确年份。,相同

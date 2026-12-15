@@ -1,0 +1,91 @@
+﻿走廊编号,走廊名称图例,年份,运行方案图例,车辆公里排放_kgCO2_per_km,柴油基准_kgCO2_per_km,路径
+G1,JingHa,2023,With OCP,0.8839107902842804,1.018,Observed 2023 official
+G1,JingHa,2023,Without OCP,0.8357962498760223,1.018,Observed 2023 official
+G1,JingHa,2030,With OCP,0.8077787274822363,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G1,JingHa,2030,Without OCP,0.7873698805558731,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G1,JingHa,2040,With OCP,0.5339766862111701,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G1,JingHa,2040,Without OCP,0.5244704579765634,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G1,JingHa,2050,With OCP,0.4275815459426804,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G1,JingHa,2050,Without OCP,0.4138285684796204,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G1,JingHa,2060,With OCP,0.3466470280535723,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G1,JingHa,2060,Without OCP,0.3282626506051002,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G15,ShenHai,2023,With OCP,0.9022083472451544,1.018,Observed 2023 official
+G15,ShenHai,2023,Without OCP,0.9091983612905182,1.018,Observed 2023 official
+G15,ShenHai,2030,With OCP,0.759645810430893,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G15,ShenHai,2030,Without OCP,0.7674682568309572,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G15,ShenHai,2040,With OCP,0.5689968808577385,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G15,ShenHai,2040,Without OCP,0.5674058123924204,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G15,ShenHai,2050,With OCP,0.4321491726063724,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G15,ShenHai,2050,Without OCP,0.432562464401067,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G15,ShenHai,2060,With OCP,0.3251829599952149,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G15,ShenHai,2060,Without OCP,0.327691940620653,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G2,JingHu,2023,With OCP,0.9768427064187823,1.018,Observed 2023 official
+G2,JingHu,2023,Without OCP,0.960452882265568,1.018,Observed 2023 official
+G2,JingHu,2030,With OCP,0.8000397542155478,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G2,JingHu,2030,Without OCP,0.8180316970302501,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G2,JingHu,2040,With OCP,0.5618924726362254,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G2,JingHu,2040,Without OCP,0.5868843612035172,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G2,JingHu,2050,With OCP,0.4421132592445727,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G2,JingHu,2050,Without OCP,0.4554863402720268,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G2,JingHu,2060,With OCP,0.3567160840323148,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G2,JingHu,2060,Without OCP,0.3636503577672297,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G20,QingYin,2023,With OCP,1.0402997398554714,1.018,Observed 2023 official
+G20,QingYin,2023,Without OCP,1.0403244476272877,1.018,Observed 2023 official
+G20,QingYin,2030,With OCP,0.7851299139256264,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G20,QingYin,2030,Without OCP,0.7764109563287352,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G20,QingYin,2040,With OCP,0.6403430189640953,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G20,QingYin,2040,Without OCP,0.6333723017758722,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G20,QingYin,2050,With OCP,0.5043606836752643,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G20,QingYin,2050,Without OCP,0.4983759336914164,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G20,QingYin,2060,With OCP,0.3961038183121877,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G20,QingYin,2060,Without OCP,0.3915214642999552,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G30,LianHuo,2023,With OCP,1.041344879235547,1.018,Observed 2023 official
+G30,LianHuo,2023,Without OCP,1.042087647111819,1.018,Observed 2023 official
+G30,LianHuo,2030,With OCP,0.9686640787671926,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G30,LianHuo,2030,Without OCP,0.9608384764846292,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G30,LianHuo,2040,With OCP,0.8169060423748724,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G30,LianHuo,2040,Without OCP,0.809138997399752,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G30,LianHuo,2050,With OCP,0.604513054190104,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G30,LianHuo,2050,Without OCP,0.59619977352822,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G30,LianHuo,2060,With OCP,0.4426336754875564,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G30,LianHuo,2060,Without OCP,0.4347274485823628,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G4,JingGangAo,2023,With OCP,0.9132026268587352,1.018,Observed 2023 official
+G4,JingGangAo,2023,Without OCP,0.923632671542649,1.018,Observed 2023 official
+G4,JingGangAo,2030,With OCP,0.7580220637800404,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G4,JingGangAo,2030,Without OCP,0.7667450818641482,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G4,JingGangAo,2040,With OCP,0.5740947031230961,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G4,JingGangAo,2040,Without OCP,0.5813062939140538,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G4,JingGangAo,2050,With OCP,0.427001307922802,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G4,JingGangAo,2050,Without OCP,0.4370437472733444,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G4,JingGangAo,2060,With OCP,0.3182735323389794,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G4,JingGangAo,2060,Without OCP,0.3296807295165649,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G42,HuRong,2023,With OCP,0.8363939471227251,1.018,Observed 2023 official
+G42,HuRong,2023,Without OCP,0.8388999962957242,1.018,Observed 2023 official
+G42,HuRong,2030,With OCP,0.6054192411514896,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G42,HuRong,2030,Without OCP,0.6229916288213848,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G42,HuRong,2040,With OCP,0.4445876672792497,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G42,HuRong,2040,Without OCP,0.4738472554289111,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G42,HuRong,2050,With OCP,0.3339327907295471,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G42,HuRong,2050,Without OCP,0.3557828806851387,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G42,HuRong,2060,With OCP,0.2566300889843692,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G42,HuRong,2060,Without OCP,0.2708934067081013,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G55,ErGuang,2023,With OCP,1.0071183371463428,1.018,Observed 2023 official
+G55,ErGuang,2023,Without OCP,0.9549013771050432,1.018,Observed 2023 official
+G55,ErGuang,2030,With OCP,0.8355438882831239,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G55,ErGuang,2030,Without OCP,0.8061811798422162,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G55,ErGuang,2040,With OCP,0.6937446434882837,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G55,ErGuang,2040,Without OCP,0.6629043338512512,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G55,ErGuang,2050,With OCP,0.5355755419585175,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G55,ErGuang,2050,Without OCP,0.506544430099842,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G55,ErGuang,2060,With OCP,0.4098461267617481,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G55,ErGuang,2060,Without OCP,0.384030815914116,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G65,BaoMao,2023,With OCP,0.9361774305032996,1.018,Observed 2023 official
+G65,BaoMao,2023,Without OCP,0.9446170718441764,1.018,Observed 2023 official
+G65,BaoMao,2030,With OCP,0.7701342007954972,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G65,BaoMao,2030,Without OCP,0.7743416314131575,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G65,BaoMao,2040,With OCP,0.6247566313978608,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G65,BaoMao,2040,Without OCP,0.6285408454825958,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G65,BaoMao,2050,With OCP,0.4777898368821376,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G65,BaoMao,2050,Without OCP,0.4803847512679863,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G65,BaoMao,2060,With OCP,0.362317814410173,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"
+G65,BaoMao,2060,Without OCP,0.3640836022937754,1.018,"Jia et al. (2024), yuce.csv figure-extracted approximation"

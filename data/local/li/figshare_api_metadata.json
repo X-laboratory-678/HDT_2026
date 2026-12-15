@@ -1,0 +1,222 @@
+{
+  "files": [
+    {
+      "id": 63393792,
+      "name": "Annotation of the dataset.pdf",
+      "size": 231104,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/63393792",
+      "supplied_md5": "3e1e84f1ba511f1cd60732da018b4abd",
+      "computed_md5": "3e1e84f1ba511f1cd60732da018b4abd",
+      "mimetype": "application/pdf"
+    },
+    {
+      "id": 63393795,
+      "name": "CEF data for Scenario S1.xlsx",
+      "size": 16131311,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/63393795",
+      "supplied_md5": "3cdf56af1e9c90167fc4c85ccc5afd5b",
+      "computed_md5": "3cdf56af1e9c90167fc4c85ccc5afd5b",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": 63393798,
+      "name": "CEF data for Scenario S2.xlsx",
+      "size": 16106458,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/63393798",
+      "supplied_md5": "89cf04647b869f07bc6292f96de709b7",
+      "computed_md5": "89cf04647b869f07bc6292f96de709b7",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": 63393804,
+      "name": "CEF data for Scenario S3.xlsx",
+      "size": 16109383,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/63393804",
+      "supplied_md5": "11c4fd682ea1d34ea2d5567fef7569dd",
+      "computed_md5": "11c4fd682ea1d34ea2d5567fef7569dd",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": 63393807,
+      "name": "CEF data for Scenario S4.xlsx",
+      "size": 16570587,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/63393807",
+      "supplied_md5": "f44481d3a68173e42e23a0a6ad2b9d99",
+      "computed_md5": "f44481d3a68173e42e23a0a6ad2b9d99",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": 63393810,
+      "name": "CEF data for Scenario S5.xlsx",
+      "size": 15369253,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/63393810",
+      "supplied_md5": "000e7e64068b21271a5fdff713a8deb0",
+      "computed_md5": "000e7e64068b21271a5fdff713a8deb0",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    },
+    {
+      "id": 63393801,
+      "name": "Input parameters of the dataset.xlsx",
+      "size": 244282,
+      "is_link_only": false,
+      "download_url": "https://ndownloader.figshare.com/files/63393801",
+      "supplied_md5": "a911826bc0a0c9c5ed5a3cdfc3bf592b",
+      "computed_md5": "a911826bc0a0c9c5ed5a3cdfc3bf592b",
+      "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet"
+    }
+  ],
+  "folder_structure": {},
+  "authors": [
+    {
+      "id": 21264612,
+      "full_name": "Yaowang Li",
+      "first_name": "Yaowang",
+      "last_name": "Li",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 21264614,
+      "full_name": "Shixu Zhang",
+      "first_name": "Shixu",
+      "last_name": "Zhang",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 23771,
+      "full_name": "Ning Zhang",
+      "first_name": "Ning",
+      "last_name": "Zhang",
+      "is_active": false,
+      "url_name": "Ning_Zhang",
+      "orcid_id": ""
+    },
+    {
+      "id": 522424,
+      "full_name": "Yuliang Liu",
+      "first_name": "Yuliang",
+      "last_name": "Liu",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 21264615,
+      "full_name": "Ershun Du",
+      "first_name": "Ershun",
+      "last_name": "Du",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 11821186,
+      "full_name": "Chongqing Kang",
+      "first_name": "Chongqing",
+      "last_name": "Kang",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 1950118,
+      "full_name": "Yuting Qin",
+      "first_name": "Yuting",
+      "last_name": "Qin",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 779178,
+      "full_name": "Weiran Li",
+      "first_name": "Weiran",
+      "last_name": "Li",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    },
+    {
+      "id": 12835,
+      "full_name": "Yi Xie",
+      "first_name": "Yi",
+      "last_name": "Xie",
+      "is_active": false,
+      "url_name": "Yi_Xie",
+      "orcid_id": ""
+    },
+    {
+      "id": 433772,
+      "full_name": "Hongyi Wei",
+      "first_name": "Hongyi",
+      "last_name": "Wei",
+      "is_active": false,
+      "url_name": "_",
+      "orcid_id": ""
+    }
+  ],
+  "custom_fields": [],
+  "figshare_url": "https://figshare.com/articles/dataset/Hourly_carbon_emission_factors_of_31_provinces_and_cities_in_China_from_2025_to_2060/28953545",
+  "download_disabled": false,
+  "description": "<p dir=\"ltr\">High temporal and spatial resolution projected electricity carbon emission factors of China from 2025-2060</p>",
+  "funding": null,
+  "funding_list": [],
+  "version": 3,
+  "status": "public",
+  "size": 80762378,
+  "created_date": "2026-04-02T03:51:56Z",
+  "modified_date": "2026-04-02T03:52:26Z",
+  "is_public": true,
+  "is_confidential": false,
+  "is_metadata_record": false,
+  "confidential_reason": "",
+  "metadata_reason": "",
+  "license": {
+    "value": null,
+    "name": null,
+    "url": null
+  },
+  "tags": [
+    "Hourly carbon emission factors"
+  ],
+  "keywords": [
+    "Hourly carbon emission factors"
+  ],
+  "categories": [],
+  "references": [],
+  "has_linked_file": false,
+  "citation": "Li, Yaowang; Zhang, Shixu; Zhang, Ning; Liu, Yuliang; Du, Ershun; Kang, Chongqing; et al. (2025). High temporal and spatial resolution projected electricity carbon emission factors of China from 2025-2060. figshare. Dataset. https://doi.org/10.6084/m9.figshare.28953545.v3",
+  "related_materials": [],
+  "is_embargoed": false,
+  "embargo_date": null,
+  "embargo_type": null,
+  "embargo_title": "",
+  "embargo_reason": "",
+  "embargo_options": [],
+  "id": 28953545,
+  "title": "High temporal and spatial resolution projected electricity carbon emission factors of China from 2025-2060",
+  "doi": "10.6084/m9.figshare.28953545.v3",
+  "handle": "",
+  "url": "https://api.figshare.com/v2/articles/28953545",
+  "published_date": "2026-04-02T03:51:56Z",
+  "thumb": "https://s3-eu-west-1.amazonaws.com/pfigshare-u-previews/63393792/thumb.png",
+  "defined_type": 3,
+  "defined_type_name": "dataset",
+  "group_id": null,
+  "url_private_api": "https://api.figshare.com/v2/account/articles/28953545",
+  "url_public_api": "https://api.figshare.com/v2/articles/28953545",
+  "url_private_html": "https://figshare.com/account/articles/28953545",
+  "url_public_html": "https://figshare.com/articles/dataset/Hourly_carbon_emission_factors_of_31_provinces_and_cities_in_China_from_2025_to_2060/28953545",
+  "timeline": {},
+  "resource_title": null,
+  "resource_doi": null
+}

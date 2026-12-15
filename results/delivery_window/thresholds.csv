@@ -1,0 +1,25 @@
+﻿corridor_id,mode,first_feasible_tested_grace_pct,first_feasible_UEC_CNY_per_km,first_feasible_optimality_proven,first_feasible_mathematically_validated,feasible_tested_levels_n,threshold_is_discrete_5pct_grid,unproven_tested_levels_n,strict_deadline_reference_hours
+g36NingLuo,Human Station,20,1.82019508250314,True,True,7,True,0,10.6591999401
+g36NingLuo,Human Wireless,0,4.14896461329515,True,True,11,True,0,10.6591999401
+g36NingLuo,Autonomous Station,10,1.82277520043446,True,True,9,True,0,10.6591999401
+g36NingLuo,Autonomous Wireless,0,4.03788832400642,True,True,11,True,0,10.6591999401
+g12HuiWu,Human Station,20,1.93332437519853,True,True,7,True,0,12.8726745452
+g12HuiWu,Human Wireless,0,4.18398870991234,True,True,11,True,0,12.8726745452
+g12HuiWu,Autonomous Station,15,1.93542347046799,True,True,8,True,0,12.8726745452
+g12HuiWu,Autonomous Wireless,0,4.09362085867368,True,True,11,True,0,12.8726745452
+g10SuiMan,Human Station,25,2.4332900310883,True,True,6,True,0,20.1867343596
+g10SuiMan,Human Wireless,0,4.20029673842208,True,True,11,True,0,20.1867343596
+g10SuiMan,Autonomous Station,15,2.47027423403751,True,True,8,True,0,20.1867343596
+g10SuiMan,Autonomous Wireless,0,4.06213658641848,True,True,11,True,0,20.1867343596
+g20QingYin,Human Station,25,2.4309694665146,True,True,6,True,0,18.7961818441
+g20QingYin,Human Wireless,0,4.20943088993463,True,True,11,True,0,18.7961818441
+g20QingYin,Autonomous Station,15,2.46579574087228,True,True,8,True,0,18.7961818441
+g20QingYin,Autonomous Wireless,0,4.07374012126544,True,True,11,True,0,18.7961818441
+g5JingKun,Human Station,30,3.00840336327899,True,True,5,True,0,35.1372080036
+g5JingKun,Human Wireless,0,4.23277660475925,True,True,11,True,0,35.1372080036
+g5JingKun,Autonomous Station,20,3.02199900436024,True,True,7,True,0,35.1372080036
+g5JingKun,Autonomous Wireless,0,4.04118600861588,True,True,11,True,0,35.1372080036
+g30LianHuo,Human Station,35,2.97631290797519,True,True,4,True,3,57.0161506863
+g30LianHuo,Human Wireless,0,4.2084722244225,True,True,11,True,6,57.0161506863
+g30LianHuo,Autonomous Station,25,3.0139476503312,True,True,6,True,0,57.0161506863
+g30LianHuo,Autonomous Wireless,0,4.02114735535447,True,True,11,True,1,57.0161506863

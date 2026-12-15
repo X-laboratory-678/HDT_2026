@@ -1,0 +1,156 @@
+﻿省份,年份,因子_kgCO2_per_kWh,来源状态,输入单位元数据
+Beijing,2023,0.5554,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Tianjin,2023,0.6796,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Hebei,2023,0.6516,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Shanxi,2023,0.6634,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+NeiMongol,2023,0.6479,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Liaoning,2023,0.4878,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Jilin,2023,0.4671,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Heilongjiang,2023,0.5229,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Shanghai,2023,0.5737,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Jiangsu,2023,0.5827,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Zhejiang,2023,0.4974,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Anhui,2023,0.6553,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Fujian,2023,0.4211,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Jiangxi,2023,0.5836,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Shandong,2023,0.6191,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Henan,2023,0.5897,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Hubei,2023,0.4044,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Hunan,2023,0.4976,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Guangdong,2023,0.4419,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Guangxi,2023,0.4476,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Hainan,2023,0.3648,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Chongqing,2023,0.5581,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Sichuan,2023,0.1564,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Guizhou,2023,0.5683,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Yunnan,2023,0.1333,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Shaanxi,2023,0.6335,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Gansu,2023,0.4471,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Qinghai,2023,0.1796,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+NingxiaHui,2023,0.6187,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+XinjiangUygur,2023,0.6021,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Xizang,2023,0.2472,Goal23 verified 2023 factor; Xizang proxy retained,Goal27/Goal23 labeled kg CO2/kWh
+Liaoning,2030,0.4643,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Liaoning,2040,0.3452,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Liaoning,2050,0.2656,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Liaoning,2060,0.1991,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jilin,2030,0.4382,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jilin,2040,0.2574,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jilin,2050,0.2129,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jilin,2060,0.1777,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Heilongjiang,2030,0.5777,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Heilongjiang,2040,0.4878,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Heilongjiang,2050,0.3686,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Heilongjiang,2060,0.268,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hebei,2030,0.5432,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hebei,2040,0.4557,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hebei,2050,0.3659,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hebei,2060,0.2918,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+NeiMongol,2030,0.6003,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+NeiMongol,2040,0.5541,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+NeiMongol,2050,0.4354,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+NeiMongol,2060,0.3353,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shanxi,2030,0.5266,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shanxi,2040,0.465,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shanxi,2050,0.3677,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shanxi,2060,0.2881,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Tianjin,2030,0.5599,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Tianjin,2040,0.3675,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Tianjin,2050,0.2863,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Tianjin,2060,0.2245,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shandong,2030,0.4411,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shandong,2040,0.3467,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shandong,2050,0.2731,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shandong,2060,0.2158,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Beijing,2030,0.5146,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Beijing,2040,0.2811,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Beijing,2050,0.2329,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Beijing,2060,0.205,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Anhui,2030,0.5416,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Anhui,2040,0.4944,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Anhui,2050,0.3801,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Anhui,2060,0.2844,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jiangsu,2030,0.5302,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jiangsu,2040,0.4322,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jiangsu,2050,0.3194,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jiangsu,2060,0.2403,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shanghai,2030,0.3906,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shanghai,2040,0.2832,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shanghai,2050,0.2142,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shanghai,2060,0.1701,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Zhejiang,2030,0.4738,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Zhejiang,2040,0.3554,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Zhejiang,2050,0.2546,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Zhejiang,2060,0.1908,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Fujian,2030,0.3661,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Fujian,2040,0.2714,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Fujian,2050,0.2054,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Fujian,2060,0.1565,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Henan,2030,0.4816,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Henan,2040,0.3587,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Henan,2050,0.2624,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Henan,2060,0.1897,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jiangxi,2030,0.4778,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jiangxi,2040,0.3361,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jiangxi,2050,0.2571,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Jiangxi,2060,0.1978,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hubei,2030,0.3374,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hubei,2040,0.2544,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hubei,2050,0.1822,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hubei,2060,0.1316,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Chongqing,2030,0.3226,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Chongqing,2040,0.1871,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Chongqing,2050,0.1481,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Chongqing,2060,0.1248,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hunan,2030,0.3915,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hunan,2040,0.2758,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hunan,2050,0.2068,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hunan,2060,0.156,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Sichuan,2030,0.1209,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Sichuan,2040,0.0541,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Sichuan,2050,0.0364,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Sichuan,2060,0.0257,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guangxi,2030,0.3522,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guangxi,2040,0.284,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guangxi,2050,0.2169,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guangxi,2060,0.1611,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hainan,2030,0.2491,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hainan,2040,0.1508,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hainan,2050,0.1217,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Hainan,2060,0.0923,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guangdong,2030,0.3837,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guangdong,2040,0.3075,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guangdong,2050,0.2163,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guangdong,2060,0.1543,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guizhou,2030,0.4039,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guizhou,2040,0.3154,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guizhou,2050,0.2285,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Guizhou,2060,0.1658,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Yunnan,2030,0.1,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Yunnan,2040,0.0846,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Yunnan,2050,0.0585,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Yunnan,2060,0.0425,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+NingxiaHui,2030,0.5258,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+NingxiaHui,2040,0.4144,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+NingxiaHui,2050,0.3313,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+NingxiaHui,2060,0.2604,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+XinjiangUygur,2030,0.6159,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+XinjiangUygur,2040,0.4958,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+XinjiangUygur,2050,0.3218,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+XinjiangUygur,2060,0.1997,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shaanxi,2030,0.4906,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shaanxi,2040,0.3878,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shaanxi,2050,0.3015,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Shaanxi,2060,0.2341,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Gansu,2030,0.5097,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Gansu,2040,0.3555,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Gansu,2050,0.2558,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Gansu,2060,0.1844,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Qinghai,2030,0.0798,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Qinghai,2040,0.0541,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Qinghai,2050,0.0232,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Qinghai,2060,0.0139,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Xizang,2030,0.2177,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Xizang,2040,0.1191,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Xizang,2050,0.0717,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic
+Xizang,2060,0.0418,"Jia et al. (2024), yuce.csv figure-extracted approximation",Raw yuce.csv has no unit field; legacy program treats as kg CO2/kWh by emission arithmetic

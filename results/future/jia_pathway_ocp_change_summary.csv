@@ -1,0 +1,11 @@
+﻿年份,路径,功能单位,OCP降低走廊数,OCP增加走廊数,基本不变走廊数,逐走廊排放变化率平均_pct,逐走廊排放变化率最小_pct,逐走廊排放变化率最大_pct
+2023,Observed 2023 official,vehicle-km,13,21,1,2.3147705089265305,-5.386043739032964,19.66569884070173
+2023,Observed 2023 official,tonne-km,13,21,1,2.3147705089265305,-5.386043739032942,19.665698840701708
+2030,"Jia et al. (2024), yuce.csv figure-extracted approximation",vehicle-km,13,21,1,1.5377206911210446,-5.236118453816319,14.768432643919915
+2030,"Jia et al. (2024), yuce.csv figure-extracted approximation",tonne-km,13,21,1,1.5377206911210457,-5.2361184538163075,14.768432643919915
+2040,"Jia et al. (2024), yuce.csv figure-extracted approximation",vehicle-km,11,23,1,1.978654406951022,-10.432914467187471,21.81237222319934
+2040,"Jia et al. (2024), yuce.csv figure-extracted approximation",tonne-km,11,23,1,1.9786544069510237,-10.432914467187459,21.81237222319934
+2050,"Jia et al. (2024), yuce.csv figure-extracted approximation",vehicle-km,11,23,1,2.26206964639799,-10.458362333373383,23.516362134417214
+2050,"Jia et al. (2024), yuce.csv figure-extracted approximation",tonne-km,11,23,1,2.2620696463979906,-10.458362333373362,23.51636213441719
+2060,"Jia et al. (2024), yuce.csv figure-extracted approximation",vehicle-km,10,24,1,2.55161672403334,-9.22279735578283,24.99043167935571
+2060,"Jia et al. (2024), yuce.csv figure-extracted approximation",tonne-km,10,24,1,2.5516167240333383,-9.22279735578283,24.99043167935571

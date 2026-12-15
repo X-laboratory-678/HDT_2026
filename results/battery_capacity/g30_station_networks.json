@@ -1,0 +1,41 @@
+{
+  "route": "G30连霍高速",
+  "route_length_km": 4081.292054900895,
+  "baseline_network_definition": "Saved Goal13 terminal-matched SOC-threshold baseline: actual positive-q sites from terminal_matched_charging_detail.csv",
+  "baseline_sites_km": [
+    360.0,
+    720.0,
+    1080.0,
+    1440.0,
+    1800.0,
+    2160.0,
+    2520.0,
+    2880.0,
+    3240.0,
+    3600.0,
+    3960.0
+  ],
+  "baseline_source_results": "py\\UECstation\\reviewer3_comment1_full35_capacity\\results\\terminal_matched_baseline\\terminal_matched_baseline_results.csv",
+  "baseline_source_charging_detail": "py\\UECstation\\reviewer3_comment1_full35_capacity\\results\\terminal_matched_baseline\\terminal_matched_charging_detail.csv",
+  "ocp_network_definition": "Only Goal13 corrected OCP route nodes with saved positive battery-side charge (charge_kWh > 1e-6)",
+  "ocp_sites_km": [
+    60.0,
+    300.0,
+    660.0,
+    960.0,
+    1020.0,
+    1320.0,
+    1560.0,
+    1920.0,
+    2220.0,
+    2280.0,
+    2580.0,
+    2820.0,
+    3180.0,
+    3480.0,
+    3540.0,
+    3780.0
+  ],
+  "baseline_network_equals_latest_rule_positive_sites": true,
+  "note": "Rest-only nodes are not classified as charging stations. They remain available as vehicle stop/rest nodes in the OCP operation model."
+}

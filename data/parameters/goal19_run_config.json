@@ -1,0 +1,18 @@
+{
+  "capacity_search_upper_bound_kWh": 2000,
+  "solver": "HiGHS via Pyomo",
+  "solver_version_target": "Pyomo 6.11.0; HiGHS 1.16.0",
+  "time_limit_seconds": 600,
+  "threads": 2,
+  "mip_relative_gap": 0.000001,
+  "energy_model": "fixed at Goal13 route-distance tier; no battery-mass coupling",
+  "soc_start_fraction": 1.0,
+  "soc_min_fraction": 0.2,
+  "terminal_soc": "lower bound only, same as Goal13",
+  "post_charge_capacity_constraint": "SOC[i] + q[i] <= Cap",
+  "charge_energy_side": "battery side q; grid purchase q/eta",
+  "fixed_station_policy": "only route candidates with positive saved Goal13 battery-side charge (charge_kWh > 1e-6); vehicle rest-only stops remain available as operating stops but are not treated as fixed charging stations",
+  "no_deadline_primary": true,
+  "common_deadline_G30": "saved Goal13 terminal-matched SOC-threshold baseline G30 transport time (75.0964307733 h), with its 11 positive-charge stations; see experiments/g30_common_deadline_source.json",
+  "cost_boundary": "Goal13 four UEC components; excludes time and stop penalties from reported UEC"
+}

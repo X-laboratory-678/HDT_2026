@@ -1,0 +1,39 @@
+{
+  "python_version": "3.11.7",
+  "pyomo_version": "6.11.0",
+  "highspy_version": "1.16.0",
+  "highs_native_version": "1.16.0",
+  "query_method": "highspy.Highs().getOptionValue(option_name)",
+  "solver_called": false,
+  "pyomo_solver_options": {},
+  "options": {
+    "mip_rel_gap": {
+      "status": "HighsStatus.kOk",
+      "value": 0.0001
+    },
+    "mip_abs_gap": {
+      "status": "HighsStatus.kOk",
+      "value": 1e-06
+    },
+    "mip_feasibility_tolerance": {
+      "status": "HighsStatus.kOk",
+      "value": 1e-06
+    },
+    "primal_feasibility_tolerance": {
+      "status": "HighsStatus.kOk",
+      "value": 1e-07
+    },
+    "dual_feasibility_tolerance": {
+      "status": "HighsStatus.kOk",
+      "value": 1e-07
+    },
+    "time_limit": {
+      "status": "HighsStatus.kOk",
+      "value": "infinity"
+    },
+    "threads": {
+      "status": "HighsStatus.kOk",
+      "value": 0
+    }
+  }
+}

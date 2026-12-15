@@ -1,0 +1,45 @@
+﻿参数,方案,取值,单位,原始文件及位置,来源判断
+Cap_kgH2,H2_grey,42.25,kg H₂,truck_h2_both.json; h2.py:81,配置文件直接设置
+SOC0,H2_grey,1.0,fraction,"truck_h2_both.json; h2.py:82,234",配置文件直接设置；初始库存固定
+SOCmin,H2_grey,0.2,fraction,"truck_h2_both.json; h2.py:83,249-257",配置文件直接设置；作为最低库存
+h2_per_km_kg,H2_grey,0.065,kg H₂/km,truck_h2_both.json; h2.py:84,配置文件直接设置；未找到本地原始引文
+refuel_rate_kg_per_min,H2_grey,3.6,kg H₂/min,truck_h2_both.json; h2.py:88-89,配置文件直接设置
+v_kmh,H2_grey,80.0,km/h,truck_h2_both.json,配置文件直接设置
+depart_hour0,H2_grey,6.0,h,truck_h2_both.json,配置文件直接设置
+h2_price_cny_per_kg,H2_grey,51.0,CNY/kg H₂,truck_h2_both.json; h2.py:92; h2 result cost,情景价格；项目无引文记录；51与Hu et al. (2024) 20省站端均价相同，但未证实为模型原始来源/灰氢专价
+h2_ci_kgco2_per_kg,H2_grey,31.2,kg CO₂/kg H₂,truck_h2_both.json; h2.py:415-420,配置因子；气候边界/路径未说明；复算值可复现，不等于生命周期边界已验证
+truck_purchase_cost_cny,H2_grey,1400000.0,CNY,truck_h2_both.json,配置文件直接设置
+lifetime_km,H2_grey,1000000.0,km,truck_h2_both.json,配置文件直接设置
+depr_cost_cny_per_km,H2_grey,1.4,CNY/km,truck_h2_both.json,配置文件直接设置
+payload_loss_ton,H2_grey,2.0,t,truck_h2_both.json,成本模型载荷损失输入；不是HFCT实测有效载荷
+freight_rate_cny_per_ton_km,H2_grey,0.3,CNY/(t·km),truck_h2_both.json,成本模型情景
+rest_min_hours,H2_grey,0.5,h,truck_h2_both.json,配置文件直接设置
+max_drive_hours,H2_grey,4.0,h,truck_h2_both.json,配置文件直接设置
+time_cost_per_hour,H2_grey,80.0,CNY/h,truck_h2_both.json; h2.py:334-347,优化目标项；不计入报告UEC
+fuel_cost_cny_per_km,H2_grey,3.315,CNY/km,"truck_h2_both.json; h2.py:84,325-328,358-370",配置派生检查值；实际UEC按逐站q×price，并未用该字段
+co2_kg_per_km,H2_grey,2.028,kg CO₂/km,truck_h2_both.json; h2.py:413-420,配置派生检查值；代码重算耗氢×因子
+Cap_kgH2,H2_green,42.25,kg H₂,truck_h2_both.json; h2.py:81,配置文件直接设置
+SOC0,H2_green,1.0,fraction,"truck_h2_both.json; h2.py:82,234",配置文件直接设置；初始库存固定
+SOCmin,H2_green,0.2,fraction,"truck_h2_both.json; h2.py:83,249-257",配置文件直接设置；作为最低库存
+h2_per_km_kg,H2_green,0.065,kg H₂/km,truck_h2_both.json; h2.py:84,配置文件直接设置；未找到本地原始引文
+refuel_rate_kg_per_min,H2_green,3.6,kg H₂/min,truck_h2_both.json; h2.py:88-89,配置文件直接设置
+v_kmh,H2_green,80.0,km/h,truck_h2_both.json,配置文件直接设置
+depart_hour0,H2_green,6.0,h,truck_h2_both.json,配置文件直接设置
+h2_price_cny_per_kg,H2_green,77.0,CNY/kg H₂,truck_h2_both.json; h2.py:92; h2 result cost,情景价格；项目无引文记录；77与ICCT (2021) Shanghai 2020绿氢站端模型价76.8接近，但未证实为原始引用
+h2_ci_kgco2_per_kg,H2_green,7.1,kg CO₂/kg H₂,truck_h2_both.json; h2.py:415-420,配置因子；气候边界/路径未说明；复算值可复现，不等于生命周期边界已验证
+truck_purchase_cost_cny,H2_green,1400000.0,CNY,truck_h2_both.json,配置文件直接设置
+lifetime_km,H2_green,1000000.0,km,truck_h2_both.json,配置文件直接设置
+depr_cost_cny_per_km,H2_green,1.4,CNY/km,truck_h2_both.json,配置文件直接设置
+payload_loss_ton,H2_green,2.0,t,truck_h2_both.json,成本模型载荷损失输入；不是HFCT实测有效载荷
+freight_rate_cny_per_ton_km,H2_green,0.3,CNY/(t·km),truck_h2_both.json,成本模型情景
+rest_min_hours,H2_green,0.5,h,truck_h2_both.json,配置文件直接设置
+max_drive_hours,H2_green,4.0,h,truck_h2_both.json,配置文件直接设置
+time_cost_per_hour,H2_green,80.0,CNY/h,truck_h2_both.json; h2.py:334-347,优化目标项；不计入报告UEC
+fuel_cost_cny_per_km,H2_green,5.005,CNY/km,"truck_h2_both.json; h2.py:84,325-328,358-370",配置派生检查值；实际UEC按逐站q×price，并未用该字段
+co2_kg_per_km,H2_green,0.46149999999999997,kg CO₂/km,truck_h2_both.json; h2.py:413-420,配置派生检查值；代码重算耗氢×因子
+初始车载氢量,两方案,42.25,kg H₂,truck_h2_both.json × SOC0；h2.py:234,模型推导值
+反算终端车载氢量,两方案,8.450000000655203,kg H₂,SOC递推 + 保存逐站充氢计划,35路线逐条反算，均为最低SOC
+起始氢库存净消耗,两方案,33.79999999934479,kg H₂/route,初始库存−终端库存,后处理推导；原UEC未计该项购氢成本
+备查氢耗0.0454,本地检索,,kg H₂/km,py\UECstation\h2,当前氢车配置/结果中未找到；不作为模型参数
+工程参照氢耗（非原始来源）,ICCT 2022 VECTO long-haul; 15°C; reference payload 19.3t,current 9.04–9.20; future 6.64–6.72,kg H₂/100 km,"ICCT Working Paper 2022-23, Figure 10/Table 9; PDF pp.13-14",外部工程合理性参照；模型0.065 kg/km=6.5 kg/100km，接近但略低于该2030模型区间；不证明原始参数来源
+OEM产品氢耗参照（非原始来源）,Hybot F49-003 49t fuel-cell semi-trailer tractor,<10,kg H₂/100 km,"OEM official product page; model specification, accessed 2026-12-09",厂商规格可作宽范围工程参照；未见试验循环/负载条件，不能作为原模型参数依据

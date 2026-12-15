@@ -1,0 +1,10 @@
+﻿route,route_code,plan_type,province,battery_side_charge_kwh,grid_purchase_kwh,grid_factor_2023_kgCO2_per_kWh,grid_CO2_kg,factor_source_note
+g22青兰高速,G22,free_siting,Shandong,390.0000000000457,410.52631578952185,0.6191,254.15684210529295,MEE official 2023 province average
+g22青兰高速,G22,free_siting,Shanxi,540.0000000000035,568.4210526315826,0.6634,377.0905263157919,MEE official 2023 province average
+g22青兰高速,G22,free_siting,Shaanxi,419.9999999999965,442.10526315789105,0.6335,280.07368421052394,MEE official 2023 province average
+g22青兰高速,G22,free_siting,NingxiaHui,637.1747560922407,670.7102695707797,0.6187,414.96844378344144,MEE official 2023 province average
+g22青兰高速,G22,fixed_network,Shandong,360.0,378.94736842105266,0.6191,234.60631578947368,MEE official 2023 province average
+g22青兰高速,G22,fixed_network,Hebei,120.0,126.31578947368422,0.6516,82.30736842105263,MEE official 2023 province average
+g22青兰高速,G22,fixed_network,Shanxi,720.0,757.8947368421053,0.6634,502.78736842105263,MEE official 2023 province average
+g22青兰高速,G22,fixed_network,Shaanxi,600.0,631.578947368421,0.6335,400.1052631578947,MEE official 2023 province average
+g22青兰高速,G22,fixed_network,NingxiaHui,187.17475609224073,197.02605904446392,0.6187,121.90002273080984,MEE official 2023 province average

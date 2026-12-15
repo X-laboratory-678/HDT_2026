@@ -1,0 +1,17 @@
+﻿functional_unit,scope,plan,competitive_corridors,sample_corridors,category
+Vehicle-km,Scope A,Without OCP,35,35,"Vehicle-km
+Scope A"
+Vehicle-km,Scope A,With OCP,35,35,"Vehicle-km
+Scope A"
+Vehicle-km,Scope B,Without OCP,30,35,"Vehicle-km
+Scope B"
+Vehicle-km,Scope B,With OCP,30,35,"Vehicle-km
+Scope B"
+Tonne-km,Scope A,Without OCP,32,35,"Tonne-km
+Scope A"
+Tonne-km,Scope A,With OCP,31,35,"Tonne-km
+Scope A"
+Tonne-km,Scope B,Without OCP,17,35,"Tonne-km
+Scope B"
+Tonne-km,Scope B,With OCP,16,35,"Tonne-km
+Scope B"

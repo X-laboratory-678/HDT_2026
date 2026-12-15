@@ -1,0 +1,12 @@
+# Reference Python 3.11.7. Solver pins from the G2 runtime record.
+pyomo==6.11.0
+highspy==1.16.0
+# Recorded for the economic sensitivity runs. Check compatibility in a clean environment.
+numpy==2.4.6
+pandas==3.1.1
+# Versions unconfirmed in the study records
+matplotlib
+openpyxl
+Pillow
+PyMuPDF
+tzdata; platform_system == "Windows"

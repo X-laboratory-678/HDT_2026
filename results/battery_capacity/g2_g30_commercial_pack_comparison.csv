@@ -1,0 +1,9 @@
+﻿走廊,站网,容量配置_kWh,是否可行,求解状态,相对间隙,固定OCP充电站点数,固定站点_km,正充电停靠次数,电池侧总充电量_kWh,充电时间_h,驾驶时间_h,额外休息时间_h,总运输时间_h,UEC_CNY_per_km,终端SOC_kWh,SOC轨迹文件,结果说明
+G2 京沪高速,Goal13 OCP实际正充电站点固定,423,False,infeasible,,,,,,,,,,,,,No feasible solution found for this fixed pack and network.
+G2 京沪高速,Goal13 OCP实际正充电站点固定,513,False,infeasible,,,,,,,,,,,,,No feasible solution found for this fixed pack and network.
+G2 京沪高速,Goal13 OCP实际正充电站点固定,600,False,infeasible,,,,,,,,,,,,,No feasible solution found for this fixed pack and network.
+G2 京沪高速,Goal13 OCP实际正充电站点固定,750,True,optimal,1.120282684e-16,5,60.000;240.000;600.000;900.000;1020.000,5,1253.906638,3.771147783,14.85502114,1.5,20.12616892,2.525095615,150,revision\goal_19\experiments\cases\G2_qsites_commercial_750kWh\soc_trace.csv,
+G30 连霍高速,Goal13 OCP实际正充电站点固定,423,False,infeasible,,,,,,,,,,,,,No feasible solution found for this fixed pack and network.
+G30 连霍高速,Goal13 OCP实际正充电站点固定,513,False,infeasible,,,,,,,,,,,,,No feasible solution found for this fixed pack and network.
+G30 连霍高速,Goal13 OCP实际正充电站点固定,600,False,infeasible,,,,,,,,,,,,,No feasible solution found for this fixed pack and network.
+G30 连霍高速,Goal13 OCP实际正充电站点固定,750,True,optimal,0,16,60.000;300.000;660.000;960.000;1020.000;1320.000;1560.000;1920.000;2220.000;2280.000;2580.000;2820.000;3180.000;3480.000;3540.000;3780.000,16,6011.693129,18.08028009,51.01615069,6,75.09643077,3.005335198,150,revision\goal_19\experiments\cases\G30_qsites_commercial_750kWh\soc_trace.csv,
