@@ -49,7 +49,7 @@ For the 35-corridor OCP, prepare an isolated run tree with `python prepare_run.p
 
 ## Figures and saved-result workflows
 
-Figure programs and their direct data dependencies are listed in `REPRODUCIBILITY.md`. Figures 2b, 4, 5, 8, and D1 use saved result tables and do not invoke an optimizer. To render the final five-series truck-cost comparison from the final economic and hydrogen tables, prepare the `plotcheck` tree and run the staged `revision/goal_17/plot_hydrogen_comparison.py` program. The figure scripts use only repository data when their required inputs are present.
+Figure programs and their direct data dependencies are listed in `REPRODUCIBILITY.md`. Figures 2b, 4, 5, 8, and D1 use saved result tables and do not invoke an optimizer. To render Fig. 9 from the final economic and hydrogen tables, prepare a saved-result run tree with `python prepare_run.py plotcheck --profile saved`, then run `python runs/plotcheck/figures/plot_fig9.py`. The figure programs use the repository's final result tables.
 
 ## Data and reuse
 

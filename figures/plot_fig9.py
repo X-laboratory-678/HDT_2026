@@ -4,8 +4,8 @@ from __future__ import annotations
 from pathlib import Path
 import re
 
-from pathlib import Path as _RunPath
-if not (_RunPath(__file__).resolve().parents[2] / ".hdt_run").is_file():
+ROOT = Path(__file__).resolve().parents[1]
+if not (ROOT / ".hdt_run").is_file():
     raise RuntimeError("Prepare a working directory with prepare_run.py first.")
 
 import matplotlib
@@ -15,7 +15,6 @@ from matplotlib.lines import Line2D
 import numpy as np
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[2]
 ECONOMIC = ROOT / "results" / "economic" / "comparison.csv"
 HYDROGEN = ROOT / "results" / "hydrogen" / "uec_final_result.csv"
 FIGURES = ROOT / "figures"
