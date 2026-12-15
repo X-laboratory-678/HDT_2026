@@ -53,7 +53,6 @@ def load_module():
     mod = importlib.util.module_from_spec(spec)
     sys.modules[spec.name] = mod
     spec.loader.exec_module(mod)
-    mod.ADD_CAPACITY_CONSTRAINT = True
     return mod
 
 def get_input_signature(route_files):
@@ -82,8 +81,8 @@ def main():
     compare = pd.read_csv(COMPARE, encoding="utf-8-sig")
     if len(base) != 35 or len(compare) != 35:
         raise RuntimeError("Expected 35 saved baseline and comparison rows")
-    diesel = dict(zip(compare["路线文件"], compare["原论文柴油车UEC_元每km"]))
-    cmp_ocp = dict(zip(compare["路线文件"], compare["容量约束修正OCP_元每km"]))
+    diesel = dict(zip(compare["route_file"], compare["HDDT_diesel_benchmark_UEC_CNY_per_km"]))
+    cmp_ocp = dict(zip(compare["route_file"], compare["capacity_corrected_OCP_UEC_CNY_per_km"]))
     base_by_file = {r["route_file"]: r for r in base.to_dict(orient="records")}
     max_base_diff = max(abs(float(base_by_file[r]["UEC_yuan_per_km"]) - float(cmp_ocp[r])) for r in base_by_file)
     if max_base_diff > 1e-8:
@@ -154,7 +153,6 @@ def main():
             state = {"status": "running", "scenario": mult, "input_signature": sig, "completed_routes": {}, "failed_routes": {}, "started_utc": datetime.now(timezone.utc).isoformat(timespec="seconds")}
             atomic_json(state_path, state)
         mod.OUTPUT_DIR = str(schedule_dir)
-        mod.ADD_CAPACITY_CONSTRAINT = True
         scenario_prices = prices.copy()
         scenario_prices[price_col] = scenario_prices[price_col].astype(float) * mult
         for i, route_path in enumerate(route_files, 1):

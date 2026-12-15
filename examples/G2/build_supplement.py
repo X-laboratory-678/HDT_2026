@@ -1,7 +1,7 @@
 from __future__ import annotations
 
 from pathlib import Path as _RunPath
-if not (_RunPath(__file__).resolve().parents[3] / ".hdt_run").is_file():
+if not (_RunPath(__file__).resolve().parents[2] / ".hdt_run").is_file():
     raise RuntimeError("Prepare a working directory with prepare_run.py first.")
 import csv
 import json
@@ -9,7 +9,7 @@ import math
 from collections import defaultdict
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[3]
+ROOT = Path(__file__).resolve().parents[2]
 GOAL = ROOT / "revision" / "goal_13" / "supplement_01"
 RESULTS = ROOT / "py" / "UECstation" / "reviewer3_comment1_full35_capacity" / "results"
 UEC = ROOT / "py" / "UECstation"

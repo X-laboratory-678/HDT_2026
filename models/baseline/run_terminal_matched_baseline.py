@@ -388,7 +388,7 @@ def simulate_baseline(route_file: Path, truck: dict[str, Any], price_map: dict[t
         "distance_km": total_dist,
         "baseline_UEC_yuan_per_km": baseline_uec,
         "original_OCP_UEC_yuan_per_km": float(ocp_row["UEC_yuan_per_km"]),
-        "diesel_UEC_yuan_per_km": float(p2b_row["UEC_chaiyou"]),
+        "diesel_UEC_yuan_per_km": float(p2b_row["HDDT_diesel_benchmark_UEC_CNY_per_km"]),
         "baseline_charge_electricity_cost_yuan": energy_cost,
         "baseline_grid_service_cost_yuan": grid_service_cost,
         "baseline_battery_cost_yuan": battery_cost,
@@ -422,7 +422,7 @@ def simulate_baseline(route_file: Path, truck: dict[str, Any], price_map: dict[t
         "charge_delta_baseline_minus_OCP_kWh": total_charge - ocp_total_charge_saved,
         "terminal_SOC_delta_baseline_minus_OCP_pct": terminal_pct - ocp_soc / cap * 100.0,
         "baseline_minus_OCP_UEC_yuan_per_km": baseline_uec - float(ocp_row["UEC_yuan_per_km"]),
-        "baseline_below_diesel": int(baseline_uec < float(p2b_row["UEC_chaiyou"])),
+        "baseline_below_diesel": int(baseline_uec < float(p2b_row["HDDT_diesel_benchmark_UEC_CNY_per_km"])),
         "route_key": baseline_key,
     }
     return row, detail_rows
@@ -437,7 +437,7 @@ def write_terminal_report(rows: list[dict[str, Any]], detail_rows: list[dict[str
     atomic_write_csv(machine_file, rows)
     names = {
         "Route_ID": "走廊编号", "route_name": "路线名称", "route_file": "路线文件", "distance_km": "路线里程_km",
-        "baseline_UEC_yuan_per_km": "新基线UEC_元每km", "diesel_UEC_yuan_per_km": "原论文柴油车UEC_元每km",
+        "baseline_UEC_yuan_per_km": "新基线UEC_元每km", "diesel_UEC_yuan_per_km": "HDDT_diesel_benchmark_UEC_CNY_per_km",
         "baseline_charge_electricity_cost_yuan": "充电电费_元", "baseline_grid_service_cost_yuan": "电网服务费_元",
         "baseline_battery_cost_yuan": "电池费用_元", "baseline_cargo_loss_cost_yuan": "货运损失费用_元",
         "baseline_charge_count": "充电次数", "baseline_total_charged_kWh": "总充电量_kWh",
@@ -495,7 +495,7 @@ def write_terminal_report(rows: list[dict[str, Any]], detail_rows: list[dict[str
 
 - 路线数：{n}。
 - 新基线平均UEC：{mean_uec:.6f} 元/km。
-- 新基线低于原论文柴油车UEC的走廊：{below_diesel}/{n}。
+- 新基线低于HDDT diesel benchmark UEC的走廊：{below_diesel}/{n}。
 - 终端电量与对应修正OCP匹配：{len(matched)}/{n}；未匹配路线：{', '.join(unmatched) if unmatched else '无'}。
 - 新基线物理约束异常：{', '.join(constraint_failures) if constraint_failures else '无'}。
 - 平均充电量：{mean_q:.3f} kWh；平均运输时间：{mean_time:.3f} h。

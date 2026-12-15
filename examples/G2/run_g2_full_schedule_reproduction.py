@@ -33,9 +33,6 @@ SEG_INFO = [
     (5, 2, 10.0, 15.0), (6, 2, 17.0, 21.0),
 ]
 
-# Validation-only switch. False reproduces the original model; True adds only
-# the post-charge battery-capacity constraint requested for this audit.
-ADD_CAPACITY_CONSTRAINT = False
 SCRIPT_DIR = os.path.dirname(os.path.abspath(__file__))
 DATA_DIR = os.path.abspath(os.path.join(SCRIPT_DIR, "..", "..", "py", "UECstation"))
 OUTPUT_DIR = os.path.join(SCRIPT_DIR, "results", "g2_reproduction")
@@ -212,13 +209,10 @@ def optimize_one_route(route_file, prices_df, truck):
 
     m.c_soc_max = Constraint(m.I, rule=soc_max)
 
-    # Validation-only addition: constrain battery energy immediately after
-    # charging at the current node. This line is inactive in reproduction mode.
-    if ADD_CAPACITY_CONSTRAINT:
-        def post_charge_cap(m, i):
-            return m.SOC[i] + m.q[i] <= Cap
+    def post_charge_cap(m, i):
+        return m.SOC[i] + m.q[i] <= Cap
 
-        m.c_post_charge_cap = Constraint(m.I, rule=post_charge_cap)
+    m.c_post_charge_cap = Constraint(m.I, rule=post_charge_cap)
 
     def time_dyn(m, i):
         if i == 0: return Constraint.Skip
@@ -447,13 +441,7 @@ def optimize_one_route(route_file, prices_df, truck):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser()
-    parser.add_argument(
-        "--capacity-constraint",
-        action="store_true",
-        help="Add SOC[i] + q[i] <= Cap; default runs the original unconstrained model.",
-    )
-    args = parser.parse_args()
-    ADD_CAPACITY_CONSTRAINT = args.capacity_constraint
+    parser.parse_args()
 
     BASE_DIR = SCRIPT_DIR
 
@@ -506,7 +494,7 @@ if __name__ == "__main__":
             }
             atomic_json(CHECKPOINT_FILE, checkpoint)
 
-        print(f"找到 {len(route_files)} 条路线，开始处理...（容量约束={ADD_CAPACITY_CONSTRAINT}）")
+        print(f"找到 {len(route_files)} 条路线，开始处理...（容量约束=True）")
 
         summary = []
         completed = checkpoint.setdefault("completed_routes", {})

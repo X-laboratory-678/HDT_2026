@@ -28,7 +28,7 @@ HERE = Path(__file__).resolve().parent
 ROOT = HERE.parents[1]
 G27 = ROOT / "revision" / "goal_27"
 G27_SUPP = G27 / "supplement"
-GOAL23_TKM = ROOT / "revision" / "goal_23" / "corridor_tonne_km_emissions.csv"
+GOAL23_TKM = ROOT / "revision" / "goal_23" / "supplement" / "harmonized_tonne_km_emissions.csv"
 ORIGINAL_P3C_ROUTES = ROOT / "py" / "UECstation" / "p3b" / "p3c.csv"
 
 JIA_CORRIDOR = G27_SUPP / "jia_pathway_corridor_emissions.csv"
@@ -178,7 +178,7 @@ def build_inputs() -> tuple[pd.DataFrame, pd.DataFrame, list[str], float, dict[s
         raise ValueError(f"Expected one diesel vehicle-km benchmark, got {diesel_values}")
     diesel_vkm = float(diesel_values[0])
     diesel_cargo["走廊编号"] = diesel_cargo["走廊编号"].map(route_code)
-    cargo_map = dict(zip(diesel_cargo["走廊编号"], diesel_cargo["柴油参考实际货物质量_t"].astype(float)))
+    cargo_map = dict(zip(diesel_cargo["走廊编号"], diesel_cargo["柴油条件性实际货重_t"].astype(float)))
     if len(cargo_map) != 35:
         raise ValueError("Expected 35 route-specific diesel reference freight masses")
     diesel_tkm_map = {route: diesel_vkm / mass for route, mass in cargo_map.items()}

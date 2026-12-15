@@ -1,6 +1,6 @@
-"""Goal 20: publication figure for corridor-specific battery capacity results.
+"""Publication figure for corridor-specific battery capacity results.
 
-Reads only saved Goal 19 CSV/JSON/source files. It does not call an optimizer.
+Reads saved capacity results and configuration. It does not call an optimizer.
 Run with: python plot_battery_capacity.py
 """
 from __future__ import annotations
@@ -35,7 +35,7 @@ MAIN_CSV = G19 / "corridor_minimum_battery_capacity.csv"
 PACK_CSV = G19 / "commercial_pack_feasibility_35_corridors.csv"
 PACK_DETAIL_CSV = G19 / "g2_g30_commercial_pack_comparison.csv"
 FINDINGS_CSV = SUPP / "corridor_capacity_findings.csv"
-RUN_CONFIG = G19 / "goal19_run_config.json"
+RUN_CONFIG = ROOT / "data" / "parameters" / "battery_capacity_run_config.json"
 MODEL_PY = ROOT / "py" / "UECstation" / "reviewer3_comment1_full35_capacity" / "run_corrected_ocp.py"
 
 # ------------------------------ Style ------------------------------------

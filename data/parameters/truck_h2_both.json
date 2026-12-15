@@ -13,7 +13,6 @@
       "depart_hour0": 6.0,
       "alpha": 0.5,
       "h2_price_cny_per_kg": 51.0,
-      "h2_ci_kgco2_per_kg": 31.2,
       "truck_purchase_cost_cny": 1400000.0,
       "lifetime_km": 1000000.0,
       "depr_cost_cny_per_km": 1.4,
@@ -24,7 +23,8 @@
       "max_drive_hours": 4.0,
       "time_cost_per_hour": 80.0,
       "fuel_cost_cny_per_km": 3.315,
-      "co2_kg_per_km": 2.028
+      "h2_ci_kgco2e_per_kg": 31.2,
+      "co2e_kg_per_km": 2.028
     },
     "H2_green": {
       "fuel_type": "H2_green",
@@ -37,7 +37,6 @@
       "depart_hour0": 6.0,
       "alpha": 0.5,
       "h2_price_cny_per_kg": 77.0,
-      "h2_ci_kgco2_per_kg": 7.1,
       "truck_purchase_cost_cny": 1400000.0,
       "lifetime_km": 1000000.0,
       "depr_cost_cny_per_km": 1.4,
@@ -48,7 +47,8 @@
       "max_drive_hours": 4.0,
       "time_cost_per_hour": 80.0,
       "fuel_cost_cny_per_km": 5.005,
-      "co2_kg_per_km": 0.46149999999999997
+      "h2_ci_kgco2e_per_kg": 7.1,
+      "co2e_kg_per_km": 0.46149999999999997
     }
   },
   "default_scenario": "H2_grey"

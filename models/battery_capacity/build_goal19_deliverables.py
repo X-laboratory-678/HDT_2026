@@ -547,7 +547,7 @@ MIIT对XGA4257BEVWC的系统比能量160.08 Wh/kg可支持对**同一公告电�
 
 ## 文件与复现
 
-- 主实验代码：[goal19_capacity_experiments.py](<revision/goal_19/goal19_capacity_experiments.py>)；固定输入配置：[goal19_run_config.json](<revision/goal_19/goal19_run_config.json>)。
+- Capacity model: [`models/battery_capacity/goal19_capacity_experiments.py`](<models/battery_capacity/goal19_capacity_experiments.py>); input configuration: [`data/parameters/battery_capacity_run_config.json`](<data/parameters/battery_capacity_run_config.json>).
 - 报告组装代码：[build_goal19_deliverables.py](<revision/goal_19/build_goal19_deliverables.py>)；G30共同deadline独立运行脚本：[run_g30_common_deadline_from_saved_baseline.py](<revision/goal_19/run_g30_common_deadline_from_saved_baseline.py>)。
 - 单案例SOC轨迹、完整求解摘要、参数及断点保存在`experiments/cases/`；全局续跑记录为`experiments/goal19_checkpoint.json`；阶段进度为`goal_19_progress.json`。
 - 使用独立环境Pyomo 6.11.0、HiGHS 1.16.0，600s时间限制、线程2、MIP相对gap目标1e-6。所有用于主表的容量与包验证记录均为optimal，求解gap见[solver_diagnostics.csv](<revision/goal_19/solver_diagnostics.csv>)。

@@ -415,13 +415,26 @@ def optimize_one_route(route_file, prices_df, truck, scenario_name: str = ""):
     # Actual energy used for driving is distance * adjusted specific consumption.
     fuel_used_total = e_km_adjusted * total_dist
     if is_h2:
-        co2_factor = float(truck.get('h2_ci_kgco2_per_kg', 0.0))  # kgCO2 per kgH2
+        emission_factor = float(truck.get('h2_ci_kgco2e_per_kg', 0.0))  # kgCO2e per kgH2
+        emission_total_kg = fuel_used_total * emission_factor
+        emission_kg_per_km = emission_total_kg / (total_dist + 1e-9)
+        emission_g_per_km = 1000.0 * emission_kg_per_km
+        emission_fields = {
+            "fuel_ci_kgco2e_per_unit": emission_factor,
+            "co2e_total_kg": emission_total_kg,
+            "co2e_g_per_km": emission_g_per_km,
+        }
     else:
-        # kgCO2 per kWh (use truck.json default_grid_emission if provided)
-        co2_factor = float(truck.get('default_grid_emission', truck.get('default_grid_emission_kg_per_kWh', 0.0)))
-    co2_total_kg = fuel_used_total * co2_factor
-    co2_kg_per_km = co2_total_kg / (total_dist + 1e-9)
-    co2_g_per_km = 1000.0 * co2_kg_per_km
+        # Operational electricity-related CO2 factor, in kg CO2/kWh.
+        emission_factor = float(truck.get('default_grid_emission', truck.get('default_grid_emission_kg_per_kWh', 0.0)))
+        emission_total_kg = fuel_used_total * emission_factor
+        emission_kg_per_km = emission_total_kg / (total_dist + 1e-9)
+        emission_g_per_km = 1000.0 * emission_kg_per_km
+        emission_fields = {
+            "emission_factor_kg_per_unit": emission_factor,
+            "co2_total_kg": emission_total_kg,
+            "co2_g_per_km": emission_g_per_km,
+        }
     return {
         "scenario": scenario_name,
         "energy_unit": energy_unit,
@@ -443,9 +456,7 @@ def optimize_one_route(route_file, prices_df, truck, scenario_name: str = ""):
         "charged_energy_unit": energy_unit,
         "fuel_used_total": fuel_used_total,
         "fuel_used_unit": energy_unit,
-        "co2_factor_kg_per_unit": co2_factor,
-        "co2_total_kg": co2_total_kg,
-        "co2_g_per_km": co2_g_per_km,
+        **emission_fields,
         "num_stops": val_stops,
         "base_cost_yuan": 0.0
     }

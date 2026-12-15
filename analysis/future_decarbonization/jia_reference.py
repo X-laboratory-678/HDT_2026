@@ -268,8 +268,8 @@ Li路径结果直接复用Goal 27已保存的S1–S5数据，在2030、2040、20
 def main() -> None:
     required = [YUCE, G23 / "corridor_province_grid_emissions.csv",
                 G23_SUPP / "initial_battery_energy_accounting.csv",
-                G23 / "corridor_tonne_km_emissions.csv",
-                G23 / "corridor_vehicle_km_emissions.csv",
+                G23_SUPP / "harmonized_tonne_km_emissions.csv",
+                G23_SUPP / "harmonized_vehicle_km_emissions.csv",
                 GOAL27_PROVINCES, GOAL27_CORRIDORS]
     missing = [str(p) for p in required if not p.exists()]
     if missing:
@@ -305,8 +305,16 @@ def main() -> None:
 
     grid = read_csv(G23 / "corridor_province_grid_emissions.csv")
     initial = read_csv(G23_SUPP / "initial_battery_energy_accounting.csv")
-    vkm = read_csv(G23 / "corridor_vehicle_km_emissions.csv").set_index("走廊编号")
-    tkm = read_csv(G23 / "corridor_tonne_km_emissions.csv").set_index("走廊编号")
+    vkm = read_csv(G23_SUPP / "harmonized_vehicle_km_emissions.csv")
+    tkm = read_csv(G23_SUPP / "harmonized_tonne_km_emissions.csv")
+    for frame, attrs, name in [
+        (vkm, ["走廊名称", "距离_km"], "vehicle-km results"),
+        (tkm, ["柴油条件性实际货重_t", "HBET条件性实际货重_t"], "tonne-km results"),
+    ]:
+        if frame.groupby("走廊编号")[attrs].nunique(dropna=False).gt(1).any().any():
+            raise ValueError(f"Conflicting corridor metadata in final {name}")
+    vkm = vkm.drop_duplicates("走廊编号").set_index("走廊编号")
+    tkm = tkm.drop_duplicates("走廊编号").set_index("走廊编号")
     prior = read_csv(GOAL27_CORRIDORS)
 
     grid["_op"] = grid["运行方案"].map(canon_operation)
@@ -349,9 +357,9 @@ def main() -> None:
 
     for route in vkm.index.astype(str):
         distance = float(vkm.loc[route, "距离_km"])
-        cargo = float(tkm.loc[route, "电动参考实际货物质量_t"])
+        cargo = float(tkm.loc[route, "HBET条件性实际货重_t"])
         diesel_vkm = DIESEL_VKM
-        diesel_cargo_t = float(tkm.loc[route, "柴油参考实际货物质量_t"])
+        diesel_cargo_t = float(tkm.loc[route, "柴油条件性实际货重_t"])
         # Goal23's prior tkm CSV retains the old HFO vehicle-km reference. For
         # harmonized Scope B comparisons use the fixed Goal23 diesel reference
         # of 1.018 kg/km divided by the same conditional diesel freight mass.

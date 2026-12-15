@@ -1,66 +1,68 @@
 # Reproducibility guide
 
-## Environment and package verification
+## Environment
 
-The isolated environment used Python 3.11.7, Pyomo 6.11.0, highspy/HiGHS 1.16.0, NumPy 2.4.6, pandas 3.1.1, Matplotlib 3.11.2, PyMuPDF 2.2, Pillow 13.0.0, and openpyxl 3.1.5. A Pyomo linear smoke model returned an optimal solution through HiGHS. All 39 Python files passed static syntax checks.
+The documented runtime is Python 3.11.7, Pyomo 6.11.0, and HiGHS 1.16.0 through `highspy`, with the scientific packages listed in `requirements.txt`. The isolated package check confirmed imports and a Pyomo-to-HiGHS linear smoke solve. The saved-run preparation restored 299 route-plan CSVs (6,488 rows) with archived columns and values intact.
 
-The saved-run preparation workflow restored 299 route plans (6,488 rows). Every restored CSV matched its archived source columns and values. The five figure programs below ran from saved results. Outputs were written in the isolated `runs/<run-name>/` tree during the package checks.
+## Main figures and tables
 
-## Figure and table reproduction map
-
-| Paper item | Program and principal inputs | Verification status |
+| Paper item | Program and direct saved inputs | Output or result record |
 |---|---|---|
-| Fig. 1 | GIS project and map layers | Separate GIS project and map-layer materials are required for regeneration. |
-| Fig. 2a | `figures/plot_fig2a.py`; `results/infrastructure/planning_years.csv` | Inputs and program are included; GIS rendering is a separate workflow. |
-| Fig. 2b | `figures/plot_fig2b.py`; diesel benchmark and `results/economic/comparison.csv` | Reproduced from saved results. Mean UEC and corridor counts match the saved table. |
-| Fig. 3 | `figures/plot_fig3.py`; economic-sensitivity and infrastructure tables | The 315-case results are included; the program passed static syntax validation, and the package runtime examples focus on the five figures listed below. |
-| Fig. 4 | `figures/plot_battery_capacity.py`; battery-capacity results | Reproduced from saved tables; saved-result validation passed. |
-| Fig. 5 | `figures/plot_fig5.py`; saved environmental panels | Reproduced from saved data; the PDF is vector and the PNG is 600 dpi. Arial semibold rendered at weight 700 in the test environment. |
-| Fig. 6a | `create_vehicle_km_figure` in `figures/plot_fig5.py` | Function and saved inputs are included; the package runtime test covered Fig. 5. |
-| Fig. 6b-c | `figures/plot_fig6.py`; Jia pathway results, p3b/p3c tables, and tonne-km data | Source and mapping inputs are supplied as documented in `DATA_SOURCES.md`; regeneration uses the saved pathway tables. |
-| Fig. 7 | `figures/plot_fig7.py`; `p3d_plot_data.csv` and pathway results | The study's 200-row plot table and pathway source and mapping inputs are supplied under `data/local/`; the archived PDF is included as a reference. |
-| Fig. 8 | `figures/plot_fig8.py`; delivery results and validation data | Reproduced from saved results. All 264 case states are retained; plotted UEC matches saved solver values. |
-| Fig. 9 | `figures/plot_fig9.py`; hydrogen and economic results | The program and saved scenario data are included; the package runtime subset covered other figures. Parameter evidence and boundaries are documented in `DATA_SOURCES.md`. |
-| Fig. D1 | `figures/plot_figD1.py`; 840-row sensitivity table, summaries, and baseline | Reproduced from saved results; no optimization was needed for this post-processing figure. |
-| Table C1-C2 | `examples/G2/` plus the G2 model and facility calculation | Archived case files and run instructions are included; a fresh solution uses the external inputs described below. |
-| Table D1 | Goal 30 screening program and `results/embodied/` tables | Saved screening outputs and parameter boundary notes accompany the analysis. |
+| Fig. 1 | GIS project and map layers | Map figure and GIS project materials. |
+| Fig. 2a | `figures/plot_fig2a.py`; `results/infrastructure/planning_years.csv` | Infrastructure planning figure. |
+| Fig. 2b | `figures/plot_fig2b.py`; `results/economic/comparison.csv`; `data/parameters/diesel_benchmark.csv` | Final baseline, OCP, and diesel UEC comparison. |
+| Fig. 3 | `figures/plot_fig3.py`; 315-case and corridor sensitivity tables, including the six-row near-parity check, and infrastructure sensitivity tables | Vehicle-cost, corridor robustness, and infrastructure sensitivity panels. |
+| Fig. 4; Table 1 | `figures/plot_battery_capacity.py`; `results/battery_capacity/` | Final minimum-capacity and pack comparison results. |
+| Fig. 5 | `figures/plot_fig5.py`; `results/environmental/panels/` | Saved operational-emissions panels. |
+| Fig. 6a | `figures/plot_fig5.py`; `results/environmental/panels/panel_a_vehicle_km_data.csv` | Final corridor vehicle-km emissions. |
+| Fig. 6b–c | `figures/plot_fig6.py`; `results/future/jia_corridors.csv`, `results/environmental/harmonized_tonne_km_emissions.csv`, and route-order input | Selected corridor emissions and pathway comparison. |
+| Fig. 7 | `figures/plot_fig7.py`; Jia pathway corridor table, `data/local/pathways/corridor_future_emissions.csv`, `results/environmental/harmonized_tonne_km_emissions.csv`, and `data/local/supplement/p3c.csv` | Six-pathway sensitivity and competitiveness figure. `p3d_plot_data.csv` is a saved derived table, not the script's sole source input. |
+| Fig. 8 | `figures/plot_fig8.py`; `results/delivery_window/` | All 264 final delivery-window cases. |
+| Fig. 9 | `figures/plot_fig9.py`; `results/economic/comparison.csv` and `results/hydrogen/uec_final_result.csv` | Five-scenario corridor cost comparison. |
+| Fig. D1 | `figures/plot_figD1.py`; `results/environmental_sensitivity/corridors.csv`, `summary.csv`, and baseline verification | 840 fixed-allocation environmental sensitivity records. |
+| Tables C1–C2 | `examples/G2/`, the G2 runner, and infrastructure deliverable builders | Archived G2 schedule and infrastructure case. |
+| Table A2 | `results/hydrogen/` and `data/parameters/truck_h2_both.json` | Hydrogen scenario costs and CO₂e supply emissions. |
+| Table D1 | `analysis/embodied_emissions/screening.py`; `results/embodied/` | Manufacturing-screen results and allocation inputs. |
 
-## Saved-result figure commands
+The direct inputs used for pathway figures are staged by `prepare_run.py` according to `run_layout.json`; the file records the mapping and integrity hashes.
 
-Create an isolated run directory and restore schedule files:
+## G2 representative case
+
+The archived case records 1,188.401691 km, five charging events, UEC of 2.525095615 CNY/km, a 3.964081711 CNY/km optimization objective including time and stop terms, 65.52 MW of rated charging power, and 26.21 MWh of storage. Route nodes and provincial tariffs are supplied in `data/local/routes/g2京沪高速.csv` and `data/local/prices.csv`.
+
+From the repository root:
+
+```sh
+python prepare_run.py g2 --profile g2
+python runs/g2/examples/G2/run_g2_full_schedule_reproduction.py
+python runs/g2/examples/G2/build_g2_deliverables.py
+python runs/g2/examples/G2/build_supplement.py
+```
+
+The archived result files provide the reference for comparing a fresh run. The vehicle OCP applies `SOC[i] + q[i] <= Cap` by default.
+
+## Saved-result figures
+
+Create an isolated figure run tree with:
 
 ```sh
 python prepare_run.py plotcheck --profile saved
 ```
 
-Run the tested plots from the repository root:
+The saved-result scripts for Figs. 2b, 4, 5, 8, and D1 read staged copies of the final result files and write outputs inside the run tree. The figure programs do not invoke the vehicle MILP when run in this profile.
 
-```sh
-python runs/plotcheck/py/UECstation/p2b/p2b_compact.py
-python runs/plotcheck/revision/goal_20/plot_battery_capacity.py
-python runs/plotcheck/revision/goal_24/plot_environmental_performance_analysis_v2.py
-python runs/plotcheck/revision/goal_22/plot_delivery_window_analysis.py
-python runs/plotcheck/revision/goal_29/figures/plot_environmental_sensitivity_v3.py
-```
+## Main optimization workflow
 
-These programs read saved tables and write figures to the isolated run tree. Fig. 4 validation covers 35 corridors; Fig. 8 retains all 264 delivery cases; Fig. D1 processes 840 corridor-scenario records. Fig. 2b, 4, 5, 8, and D1 were the tested subset in the package verification record.
-
-## G2 representative case
-
-The archived G2 case records 1,188.401691 km, five charging events, UEC of 2.525095615 CNY/km, a solver objective of 3.964081711 CNY/km including time and stop terms, 65.52 MW of charging power, and 26.21 MWh of storage for 2025. The exact route-node and province-hour tariff inputs are supplied at `data/local/routes/g2京沪高速.csv` and `data/local/prices.csv`. The runner's command-line interface was checked; these release checks did not run a fresh G2 MILP. Use the capacity-corrected OCP runner with `--capacity-constraint`. Full instructions are in `examples/G2/README.md`.
-
-## Full 35-corridor optimization
-
-The source module is `models/ocp/run_corrected_ocp.py`. The exact 35 route-node files and provincial tariff table described in `DATA_SOURCES.md` are supplied. Prepare its isolated run tree with the `ocp` profile:
+Prepare the 35-corridor route, tariff, model, and saved-result layout with:
 
 ```sh
 python prepare_run.py main35 --profile ocp
 ```
 
-The prepared tree contains the capacity-corrected OCP runner. Launch `run_corrected_ocp.py` there with `--capacity-constraint`; the terminal-matched baseline and downstream infrastructure sizing use their corresponding prepared modules. This workflow depends on the complete authorized route and tariff inputs.
+Then run `runs/main35/py/UECstation/reviewer3_comment1_full35_capacity/run_corrected_ocp.py`. The OCP uses the final post-charge capacity bound by default. The SOC-threshold baseline and infrastructure sizing workflows are separate modules; infrastructure configuration uses saved vehicle schedules and corridor service demand.
 
-## Saved results and accounting scope
+## Result completeness and interpretation
 
-The final delivery-window dataset contains 264 outcomes: 203 optimal, 51 infeasible, and 10 time-limited feasible cases. Goal 29 contains 840 sensitivity scenarios, 24 summaries, and 70 baseline-verification records. Its energy and load scenarios are post-processing evaluations based on saved vehicle results and fixed spatial charging allocation. Package runtime verification exercised saved-result figure generation. Research optimization workflows use the exact inputs described above and are listed separately.
+The delivery-window table contains 264 records: 203 optimal, 51 infeasible, and 10 time-limited feasible. Of 240 adjacent transitions, 178 have certified optimal solutions at both endpoints; those 178 comparisons have non-increasing UEC. The environmental sensitivity table contains all 840 corridor-scenario records and evaluates saved vehicle outputs using fixed spatial charging allocation.
 
-Operational emissions use Scope B CO2, including en-route electricity and the net initial battery energy assigned to the origin grid. Goal 30 reports a manufacturing-emissions screen in CO2e. Goal 31 preserves the recorded hydrogen comparison scenarios and their documented evidence and fuel-cost boundaries. These accounting scopes are described in `DATA_SOURCES.md`.
+Operational emissions are reported as CO₂. En-route charging emissions use route charging electricity; total operational emissions also account for net initial battery energy at the origin grid. Hydrogen supply and manufacturing screens use CO₂e. Their functional units and boundary descriptions are in `DATA_SOURCES.md` and the associated result tables.

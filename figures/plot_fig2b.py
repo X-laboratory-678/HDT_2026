@@ -34,65 +34,67 @@ def simplify_route_label(route):
     return route_str
 
 
-# --- 1. Read original plotting data and revised results ---
+# --- 1. Read final comparison results and the diesel benchmark ---
 BASE_DIR = Path(__file__).resolve().parent
-ORIGINAL_FILE = BASE_DIR / 'p2b.csv'
-RESULT_FILE = BASE_DIR / '35走廊完整经济性对照表_中文列名.csv'
+ROOT = Path(__file__).resolve().parents[3]
+DIESEL_FILE = BASE_DIR / 'p2b.csv'
+RESULT_FILE = ROOT / 'results' / 'economic' / 'comparison.csv'
 
-original = pd.read_csv(ORIGINAL_FILE, encoding='utf-8-sig')
+diesel = pd.read_csv(DIESEL_FILE, encoding='utf-8-sig')
 results = pd.read_csv(RESULT_FILE, encoding='utf-8-sig')
-
-required_original = ['Route_ID', 'total_dist_km', 'Truck_Traffic',
-                     'UEC_es', 'UEC_youhua', 'UEC_chaiyou']
-required_results = ['走廊编号', '原论文柴油车UEC_元每km',
-                    '新终端SOC匹配基线UEC_元每km', '容量约束修正OCP_元每km']
-for table, required, filename in [(original, required_original, ORIGINAL_FILE),
-                                   (results, required_results, RESULT_FILE)]:
+required_diesel = ['Route_ID', 'total_dist_km', 'Truck_Traffic',
+                   'HDDT_diesel_benchmark_UEC_CNY_per_km']
+required_results = ['corridor_id', 'SOC_threshold_baseline_UEC_CNY_per_km',
+                    'capacity_corrected_OCP_UEC_CNY_per_km',
+                    'HDDT_diesel_benchmark_UEC_CNY_per_km']
+for table, required, filename in [(diesel, required_diesel, DIESEL_FILE),
+                                  (results, required_results, RESULT_FILE)]:
     missing = [c for c in required if c not in table.columns]
     if missing:
         raise ValueError(f'{filename.name}: missing columns {missing}')
 
-# Match by highway ID, not by row position (e.g., g36NingLuo -> G36).
-original['_route_key'] = original['Route_ID'].map(simplify_route_label)
-results['_route_key'] = results['走廊编号'].map(simplify_route_label)
-for table in (original, results):
-    if not table['_route_key'].str.fullmatch(r'G\d+').all():
-        raise ValueError('Invalid highway ID.')
+def route_key(route):
+    match = re.match(r'^[gG]\s*0*(\d+)', str(route).strip())
+    if not match:
+        raise ValueError(f'Invalid corridor identifier: {route!r}')
+    return f"G{int(match.group(1))}"
+
+diesel['_route_key'] = diesel['Route_ID'].map(route_key)
+results['_route_key'] = results['corridor_id'].map(route_key)
+for table, filename in [(diesel, DIESEL_FILE), (results, RESULT_FILE)]:
     if len(table) != 35 or table['_route_key'].duplicated().any():
-        raise ValueError('Expected 35 unique highway IDs in each input file.')
-if set(original['_route_key']) != set(results['_route_key']):
-    raise ValueError('Highway IDs do not match between the two input files.')
-
-new_uec = results[['_route_key'] + required_results[1:]].rename(columns={
-    '原论文柴油车UEC_元每km': '_diesel_check',
-    '新终端SOC匹配基线UEC_元每km': '_baseline_new',
-    '容量约束修正OCP_元每km': '_ocp_new',
+        raise ValueError(f'{filename.name}: expected 35 unique corridor records')
+if set(diesel['_route_key']) != set(results['_route_key']):
+    raise ValueError('Corridor IDs do not match between the diesel and final results tables.')
+merged = diesel.merge(results[['_route_key', 'SOC_threshold_baseline_UEC_CNY_per_km',
+                               'capacity_corrected_OCP_UEC_CNY_per_km',
+                               'HDDT_diesel_benchmark_UEC_CNY_per_km']],
+                      on='_route_key', how='left', validate='one_to_one', suffixes=('_input', '_result'))
+for col in ['HDDT_diesel_benchmark_UEC_CNY_per_km_input',
+            'HDDT_diesel_benchmark_UEC_CNY_per_km_result']:
+    merged[col] = pd.to_numeric(merged[col], errors='raise')
+if not np.allclose(merged['HDDT_diesel_benchmark_UEC_CNY_per_km_input'],
+                   merged['HDDT_diesel_benchmark_UEC_CNY_per_km_result'], rtol=0, atol=1e-10):
+    raise ValueError('Diesel benchmark differs between the input and final result tables.')
+df = pd.DataFrame({
+    'Route_ID': merged['Route_ID'],
+    'total_dist_km': pd.to_numeric(merged['total_dist_km'], errors='raise'),
+    'Truck_Traffic': pd.to_numeric(merged['Truck_Traffic'], errors='raise'),
+    'SOC_threshold_baseline_UEC_CNY_per_km': pd.to_numeric(merged['SOC_threshold_baseline_UEC_CNY_per_km'], errors='raise'),
+    'capacity_corrected_OCP_UEC_CNY_per_km': pd.to_numeric(merged['capacity_corrected_OCP_UEC_CNY_per_km'], errors='raise'),
+    'HDDT_diesel_benchmark_UEC_CNY_per_km': merged['HDDT_diesel_benchmark_UEC_CNY_per_km_input'],
 })
-df = original.merge(new_uec, on='_route_key', how='left',
-                    sort=False, validate='one_to_one')
-for c in ['UEC_chaiyou', '_diesel_check', '_baseline_new', '_ocp_new',
-          'total_dist_km', 'Truck_Traffic']:
-    df[c] = pd.to_numeric(df[c], errors='raise')
-    if not np.isfinite(df[c]).all():
-        raise ValueError(f'Invalid numerical values in {c}.')
+for col in ['total_dist_km', 'Truck_Traffic', 'SOC_threshold_baseline_UEC_CNY_per_km',
+            'capacity_corrected_OCP_UEC_CNY_per_km', 'HDDT_diesel_benchmark_UEC_CNY_per_km']:
+    if not np.isfinite(df[col].to_numpy(dtype=float)).all():
+        raise ValueError(f'Non-finite values in {col}.')
 
-# Preserve the original diesel comparator, distance and traffic data.
-if not np.allclose(df['UEC_chaiyou'], df['_diesel_check'], rtol=0, atol=1e-8):
-    raise ValueError('Diesel UEC values differ from the original plotting file.')
-
-df['UEC_es'] = df['_baseline_new']
-df['UEC_youhua'] = df['_ocp_new']
-df = df.drop(columns=['_route_key', '_diesel_check', '_baseline_new', '_ocp_new'])
-
-# Verify the revised economic comparison before plotting.
-n_baseline = int((df['UEC_es'] < df['UEC_chaiyou']).sum())
-n_ocp = int((df['UEC_youhua'] < df['UEC_chaiyou']).sum())
+n_baseline = int((df['SOC_threshold_baseline_UEC_CNY_per_km'] < df['HDDT_diesel_benchmark_UEC_CNY_per_km']).sum())
+n_ocp = int((df['capacity_corrected_OCP_UEC_CNY_per_km'] < df['HDDT_diesel_benchmark_UEC_CNY_per_km']).sum())
 if (n_baseline, n_ocp) != (1, 18):
     raise ValueError(f'Unexpected competitiveness counts: {n_baseline}, {n_ocp}.')
-print(f'HBET without OCP: mean UEC = {df["UEC_es"].mean():.6f}; below HDDT = {n_baseline}/35')
-print(f'HBET with OCP:    mean UEC = {df["UEC_youhua"].mean():.6f}; below HDDT = {n_ocp}/35')
-
-# Save a separate plotting dataset; never overwrite p2b.csv.
+print(f'HBET without OCP: mean UEC = {df["SOC_threshold_baseline_UEC_CNY_per_km"].mean():.6f}; below HDDT = {n_baseline}/35')
+print(f'HBET with OCP:    mean UEC = {df["capacity_corrected_OCP_UEC_CNY_per_km"].mean():.6f}; below HDDT = {n_ocp}/35')
 df.to_csv(BASE_DIR / 'p2b_revised.csv', index=False, encoding='utf-8-sig')
 
 # --- 2. Data processing ---
@@ -100,8 +102,10 @@ df.to_csv(BASE_DIR / 'p2b_revised.csv', index=False, encoding='utf-8-sig')
 df_sorted = df.sort_values(by='total_dist_km', ascending=True).reset_index(drop=True)
 
 # UEC differences relative to HDDT
-df_sorted['Diff_HBET_vs_HDDT'] = df_sorted['UEC_es'] - df_sorted['UEC_chaiyou']
-df_sorted['Diff_HBET_OCP_vs_HDDT'] = df_sorted['UEC_youhua'] - df_sorted['UEC_chaiyou']
+df_sorted['Diff_HBET_vs_HDDT'] = (df_sorted['SOC_threshold_baseline_UEC_CNY_per_km']
+                                  - df_sorted['HDDT_diesel_benchmark_UEC_CNY_per_km'])
+df_sorted['Diff_HBET_OCP_vs_HDDT'] = (df_sorted['capacity_corrected_OCP_UEC_CNY_per_km']
+                                      - df_sorted['HDDT_diesel_benchmark_UEC_CNY_per_km'])
 
 # Simplified route labels: keep only Gxx
 df_sorted['Route_ID_display'] = df_sorted['Route_ID'].apply(simplify_route_label)

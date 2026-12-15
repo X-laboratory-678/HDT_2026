@@ -32,8 +32,8 @@ def plan_summary(mult, route_file):
     return text,int(len(active))
 
 def main():
-    diesel=dict(zip(CMP["路线文件"],CMP["原论文柴油车UEC_元每km"]))
-    names=dict(zip(CMP["路线文件"],CMP["路线名称"]))
+    diesel=dict(zip(CMP["route_file"],CMP["HDDT_diesel_benchmark_UEC_CNY_per_km"]))
+    names=dict(zip(CMP["route_file"],CMP["route_name"]))
     base_by={r["route_file"]:r for r in BASE.to_dict(orient="records")}
     case_rows=[]
     diag_rows=[]
@@ -47,7 +47,7 @@ def main():
             if rec.get("route_file")!=route_file:
                 raise RuntimeError(f"Route mismatch: expected {route_file}, record says {rec.get('route_file')}")
             solver_fields={
-                "走廊编号":Path(route_file).stem,"路线文件":route_file,"路线名称":names[route_file],"电价整体乘数":tm,
+                "走廊编号":Path(route_file).stem,"route_file":route_file,"route_name":names[route_file],"电价整体乘数":tm,
                 "求解来源":rec.get("solver_source"),"求解器状态":rec.get("solver_status"),"终止条件":rec.get("termination_condition"),
                 "优化目标值_基准折旧_CNY每km":rec.get("optimization_objective_yuan_per_km"),
                 "最优下界_基准折旧":rec.get("lower_bound"),"可行上界_基准折旧":rec.get("upper_bound"),"相对最优性间隙":rec.get("relative_gap"),
@@ -82,7 +82,7 @@ def main():
                 status=str(rec.get("termination_condition","missing"))
                 capok=rec.get("post_charge_capacity_ok")
                 case_rows.append({
-                    "情景编号":f"tariff{tm:g}_lifeFactor{life:g}","路线文件":route_file,"走廊编号":Path(route_file).stem,"路线名称":names[route_file],
+                    "情景编号":f"tariff{tm:g}_lifeFactor{life:g}","route_file":route_file,"走廊编号":Path(route_file).stem,"route_name":names[route_file],
                     "路线里程_km":dist,"分时电价整体乘数":tm,"电网服务变量费乘数":1.0,
                     "电池寿命相对系数":life,"绝对寿命里程已确认":"否；truck.json声明100万km但代码未将其映射到0.72元/km",
                     "基准电池折旧成本率_CNY每km":0.72,"情景电池折旧成本率_CNY每km":0.72/life,
@@ -142,7 +142,7 @@ def main():
     pd.DataFrame(summaries).sort_values(["分时电价整体乘数","电池寿命相对系数"]).to_csv(GOAL/"vehicle_sensitivity_scenario_summary.csv",index=False,encoding="utf-8-sig")
 
     classifications=[]
-    for route_file,g in cases.groupby("路线文件",sort=True):
+    for route_file,g in cases.groupby("route_file",sort=True):
         vals=g["HBET减HDDT_CNY每km"].dropna()
         count=len(vals)
         below=int((vals<0).sum())
@@ -156,7 +156,7 @@ def main():
             cls="临界经济性"
         nonoptimal=int((~g["终止条件"].eq("optimal")).sum())
         classifications.append({
-            "走廊编号":Path(route_file).stem,"路线文件":route_file,"路线名称":names[route_file],
+            "走廊编号":Path(route_file).stem,"route_file":route_file,"route_name":names[route_file],
             "柴油UEC_CNY每km":float(g["HDDT_UEC_CNY每km"].iloc[0]),"已完成情景数":count,"低于柴油UEC情景数":below,
             "UEC差值最小_CNY每km":float(vals.min()) if count else None,"UEC差值最大_CNY每km":float(vals.max()) if count else None,
             "9情景差值明细_CNY每km":"; ".join(f"{r['分时电价整体乘数']:g}x|life{r['电池寿命相对系数']:g}:{r['HBET减HDDT_CNY每km']:+.9f}" for _,r in g.sort_values(["分时电价整体乘数","电池寿命相对系数"]).iterrows() if pd.notna(r["HBET减HDDT_CNY每km"])),
@@ -173,7 +173,7 @@ def main():
     goal13_mean=float(BASE["UEC_yuan_per_km"].mean())
     summary_validation={"case_rows":len(cases),"expected_case_rows":315,"solver_diagnostic_rows":len(diag_rows),"expected_solver_diagnostic_rows":105,
                         "base_case_mean_UEC":mean_base,"goal13_base_mean_UEC":goal13_mean,"base_case_mean_abs_diff":abs(mean_base-goal13_mean) if mean_base is not None else None,
-                        "base_case_competitive_count":base_competitive,"goal13_competitive_count":int((CMP["容量约束修正OCP_元每km"]<CMP["原论文柴油车UEC_元每km"]).sum()),
+                        "base_case_competitive_count":base_competitive,"goal13_competitive_count":int((CMP["capacity_corrected_OCP_UEC_CNY_per_km"]<CMP["HDDT_diesel_benchmark_UEC_CNY_per_km"]).sum()),
                         "base_rows_all_optimal":bool(base_case["终止条件"].eq("optimal").all()) if len(base_case) else False,
                         "classification_counts":class_df["经济性鲁棒分类"].value_counts().to_dict(),
                         "scenario_counts":pd.DataFrame(summaries)["经济性走廊数"].tolist(),

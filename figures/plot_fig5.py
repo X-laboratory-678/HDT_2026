@@ -1,4 +1,4 @@
-"""Goal 24 environmental performance figure from Goal 23 Supplement CSVs.
+"""environmental performance figure environmental performance figure from Goal 23 Supplement CSVs.
 
 Reads source CSVs as read-only inputs. No optimization model is executed.
 Run: python plot_environmental_performance_analysis.py
@@ -44,7 +44,7 @@ FILES = {
     "validation": "goal_23_supplement_validation.json",
 }
 MAIN_DIESEL_ID = "ICCT_2024_46_49t"
-SCOPE_B = "Scope B"
+SCOPE_B = "Total operational emissions"
 QD_MAIN = 30.0
 LAMBDA_D_MAIN = 0.88
 CLASS_TOL = 1e-10  # same emission/cost direction tolerance used in Goal 23
@@ -90,7 +90,7 @@ def atomic_json(path: Path, obj: dict) -> None:
 
 def checkpoint(stage: str, completed: list[str], pending: list[str], extra: dict | None = None) -> None:
     state = {
-        "goal": "Goal 24: corridor environmental performance figure",
+        "goal": "environmental performance figure: corridor environmental performance figure",
         "stage": stage,
         "status": "in_progress" if pending else "complete",
         "updated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
@@ -165,7 +165,7 @@ def source_validation(frames: dict[str, pd.DataFrame]) -> tuple[dict[str, pd.Dat
 
     p = parity.loc[parity["柴油基准ID"].eq(MAIN_DIESEL_ID) & parity["排放口径"].eq(SCOPE_B)].copy()
     if len(p) != 35 or p["走廊编号"].nunique() != 35:
-        raise ValueError(f"Expected 35 unique Scope B parity rows, got {len(p)} rows/{p['走廊编号'].nunique()} IDs")
+        raise ValueError(f"Expected 35 unique total-operational-emissions parity rows, got {len(p)} rows/{p['走廊编号'].nunique()} IDs")
     p = p.set_index("走廊编号").loc[order].reset_index()
 
     ld = loading.loc[
@@ -343,7 +343,7 @@ def create_figure(panels: dict[str, pd.DataFrame], style_font: str) -> tuple[plt
     axd = fig.add_subplot(gs[2, 0])
     axe = fig.add_subplot(gs[2, 1])
 
-    # Panel a: Scope B tonne-kilometre reductions, independently scaled.
+    # Panel a: total operational tonne-kilometre reductions, independently scaled.
     x = np.arange(len(b))
     width = 0.39
     axa.bar(x - width / 2, b["baseline_tonne_km_reduction_pct"], width, color=BASELINE_COLOR,
@@ -362,10 +362,10 @@ def create_figure(panels: dict[str, pd.DataFrame], style_font: str) -> tuple[plt
     panel_label(axa, "a", "Tonne-kilometre emissions")
     format_axis(axa)
 
-    # Panel b: Scope A/B boundary counts.
+    # Panel b: en-route charging and total operational emissions counts.
     format_axis(axb)
     panel_label(axb, "b", "Accounting boundary")
-    cats = ["Vehicle-km\nEn-route", "Vehicle-km\nTotal", "Tonne-km\nEn-route", "Tonne-km\nTotal"]
+    cats = ["Vehicle-km\nEn-route charging", "Vehicle-km\nTotal operational", "Tonne-km\nEn-route charging", "Tonne-km\nTotal operational"]
     lookup = {(row.functional_unit, row.scope, row.plan): row.competitive_corridors for row in c.itertuples()}
     units = [("Vehicle-km", "Scope A"), ("Vehicle-km", "Scope B"), ("Tonne-km", "Scope A"), ("Tonne-km", "Scope B")]
     vals_base = [lookup[(unit, scope, "Without OCP")] for unit, scope in units]
@@ -429,7 +429,7 @@ def create_figure(panels: dict[str, pd.DataFrame], style_font: str) -> tuple[plt
     axd.set_ylim(0, 35)
     axd.legend(loc="upper left", frameon=False, fontsize=5.5, handlelength=1.25, labelspacing=0.15)
 
-    # Panel e: route-level cost and Scope B CO₂ changes under OCP.
+    # Panel e: route-level cost and operational CO₂ changes under OCP.
     format_axis(axe)
     panel_label(axe, "e", "Cost and emission changes under OCP")
     color_map = {"Cost and emission reductions": TRADE_COLORS["cost_down_em_down"],
@@ -468,16 +468,10 @@ def create_vehicle_km_figure(panel: pd.DataFrame, style_font: str) -> plt.Figure
     df["Pct_Opt"] = -df["ocp_vehicle_km_reduction_pct"].astype(float)
     df["Pct_Unopt"] = -df["baseline_vehicle_km_reduction_pct"].astype(float)
 
-    # Reuse only the original route-label strings; all plotted numbers come from Goal 23.
-    label_source = ROOT / "py" / "UECstation" / "p3a" / "p3a_2.csv"
-    original_labels = pd.read_csv(label_source, usecols=["Route"])
-    route_labels = {}
-    for value in original_labels["Route"].astype(str):
-        match = re.match(r"(?i)^g\s*0*(\d+)", value.strip())
-        if match:
-            route_labels[f"G{int(match.group(1))}"] = value.strip().replace("g", "G", 1)
-    if len(route_labels) != 35 or set(df["corridor_id"]) != set(route_labels):
-        raise ValueError("Original p3a route-label map does not match all 35 Goal 23 corridor IDs")
+    # Corridor identifiers come directly from the final saved result table.
+    route_labels = {str(value): str(value) for value in df["corridor_id"]}
+    if len(route_labels) != 35:
+        raise ValueError("Expected 35 unique corridor identifiers in the final result table")
     df["route_display"] = df["corridor_id"].map(route_labels)
     df = df.sort_values("Pct_Opt", ascending=True).reset_index(drop=True)
 
@@ -581,7 +575,7 @@ def build_validation(data: dict[str, pd.DataFrame], panels: dict[str, pd.DataFra
     max_vkm = float(v["ocp_vehicle_km_reduction_pct"].max())
     max_tkm = float(b["ocp_tonne_km_reduction_pct"].max())
     return {
-        "goal": "Goal 24",
+        "goal": "environmental performance figure",
         "generated_at": datetime.now().astimezone().isoformat(timespec="seconds"),
         "source_directory": str(SOURCE),
         "output_directory": str(OUT),
@@ -626,32 +620,32 @@ def build_validation(data: dict[str, pd.DataFrame], panels: dict[str, pd.DataFra
             "sample_corridors": int(v["corridor_id"].nunique()),
         },
         "figure_layout": {"main_panels": 5, "grid": "3 rows x 2 columns; panel a spans both columns", "width_mm": FIG_W_MM, "height_mm": FIG_H_MM},
-        "output_files": ["p3a.pdf", "environmental_performance_analysis.pdf", "environmental_performance_analysis.svg", "environmental_performance_analysis_600dpi.png", "panel_a_tonne_km.pdf", "panel_b_accounting_boundary.pdf", "panel_c_payload_parity.pdf", "panel_d_loading_factor.pdf", "panel_e_cost_emission_tradeoff.pdf", "p3a_vehicle_km_plot_data.csv", "panel_a_vehicle_km_data.csv", "panel_b_tonne_km_data.csv", "panel_c_accounting_boundary_data.csv", "panel_d_payload_parity_data.csv", "panel_e_loading_factor_data.csv", "panel_f_cost_emission_tradeoff_data.csv", "goal_24_report_中文.md"],
+        "output_files": ["p3a.pdf", "environmental_performance_analysis.pdf", "environmental_performance_analysis.svg", "environmental_performance_analysis_600dpi.png", "panel_a_tonne_km.pdf", "panel_b_accounting_boundary.pdf", "panel_c_payload_parity.pdf", "panel_d_loading_factor.pdf", "panel_e_cost_emission_tradeoff.pdf", "p3a_vehicle_km_plot_data.csv", "panel_a_vehicle_km_data.csv", "panel_b_tonne_km_data.csv", "panel_c_accounting_boundary_data.csv", "panel_d_payload_parity_data.csv", "panel_e_loading_factor_data.csv", "panel_f_cost_emission_tradeoff_data.csv", "figure_5_reproduction_notes.md"],
         "visual_check_required": True,
     }
 
 
 def write_report(validation: dict, panels: dict[str, pd.DataFrame]) -> None:
     lines = [
-        "# Goal 24 图件排版更新记录",
+        "# Environmental performance figure reproduction",
         "",
-        "本次只更新绘图与排版，未运行优化实验、未修改Goal 23源CSV。",
+        "本次只更新绘图排版，使用保存的最终结果。",
         "",
-        "- 新版 `p3a.pdf` 使用Goal 23 Supplement Scope B逐走廊数据，沿用原PDF宽幅竖柱图风格。排放变化率按 `(HBET − HDDT) / HDDT × 100%`：负值表示减排，正值表示排放增加；基线和OCP均有30/35条走廊减排。",
+        "- 新版 `p3a.pdf` 使用total operational emissions data by corridor，沿用原PDF宽幅竖柱图风格。排放变化率按 `(HBET − HDDT) / HDDT × 100%`：负值表示减排，正值表示排放增加；基线和OCP均有30/35条走廊减排。",
         "- 综合图删除重复的车辆公里子图，保留吨公里排放、核算边界、载荷平价、相对装载率及成本—排放变化五个子图，并按三行两列重新排版。",
-        f"- 综合图尺寸为{FIG_W_MM:.0f} × {FIG_H_MM:.0f} mm；绘图数据匹配35条唯一走廊，吨公里Scope B低于柴油参考的走廊为基线{validation['competitive_corridor_counts']['Tonne-km_Scope B_Without_OCP']}/35、OCP {validation['competitive_corridor_counts']['Tonne-km_Scope B_With_OCP']}/35。",
+        f"- 综合图尺寸为{FIG_W_MM:.0f} × {FIG_H_MM:.0f} mm；绘图数据匹配35条唯一走廊，tonne-km values below the diesel reference为基线{validation['competitive_corridor_counts']['Tonne-km_Scope B_Without_OCP']}/35、OCP {validation['competitive_corridor_counts']['Tonne-km_Scope B_With_OCP']}/35。",
         "- 车辆公里、吨公里及其余面板的原始绘图CSV均保留；新版车辆公里数据另存为 `p3a_vehicle_km_plot_data.csv`。独立面板PDF与总图一并输出。",
         "",
         "未纳入柴油上游、车辆/电池制造、充电设施建造及非CO₂气体，因此图中排放指标不表示完整WTW或生命周期排放。35条走廊统计仅适用于所选样本。",
         "",
         "自动核验摘要：",
         "",
-        f"- 车辆公里Scope B低于柴油参考：基线{validation['vehicle_km_cost_competitive_counts']['without_ocp']}/35，OCP {validation['vehicle_km_cost_competitive_counts']['with_ocp']}/35。",
-        f"- 吨公里Scope B低于柴油参考：基线{validation['competitive_corridor_counts']['Tonne-km_Scope B_Without_OCP']}/35，OCP {validation['competitive_corridor_counts']['Tonne-km_Scope B_With_OCP']}/35。",
+        f"- vehicle-km results below the diesel reference：基线{validation['vehicle_km_cost_competitive_counts']['without_ocp']}/35，OCP {validation['vehicle_km_cost_competitive_counts']['with_ocp']}/35。",
+        f"- tonne-km results below the diesel reference：基线{validation['competitive_corridor_counts']['Tonne-km_Scope B_Without_OCP']}/35，OCP {validation['competitive_corridor_counts']['Tonne-km_Scope B_With_OCP']}/35。",
         f"- 载荷平价公式核验最大绝对误差：{validation['parity_formula_validation_max_abs_error_percentage_points']:.3e}个百分点。",
-        "- PDF/SVG/PNG渲染检查及文件清单记录在 `goal_24_validation.json`。",
+        "- PDF/SVG/PNG渲染检查及文件清单记录在 `figure_5_validation.json`。",
     ]
-    (OUT / "goal_24_report_中文.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
+    (OUT / "figure_5_reproduction_notes.md").write_text("\n".join(lines) + "\n", encoding="utf-8")
 
 def main() -> None:
     # Use the already-saved panel CSVs so this text-only revision does not
@@ -671,7 +665,7 @@ def main() -> None:
     expected_rows = {"b": 35, "c": 8, "d": 35, "e": 6, "f": 35}
     actual_rows = {key: len(frame) for key, frame in panels.items()}
     if actual_rows != expected_rows:
-        raise ValueError(f"Saved Goal24 panel-data row counts differ from expected: {actual_rows}")
+        raise ValueError(f"Saved figure panel-data row counts differ from expected: {actual_rows}")
 
     chosen_font = setup_style()
     fig, axes = create_figure(panels, chosen_font)
@@ -690,7 +684,7 @@ def main() -> None:
         forbidden = [term for term in ("Scope A", "Scope B") if term in pdf_text]
         if forbidden:
             raise ValueError(f"Scope labels remain in the rendered figure text: {forbidden}")
-        required = ["Vehicle-km", "En-route", "Total", "Tonne-km",
+        required = ["Vehicle-km", "En-route charging", "Total operational", "Tonne-km",
                     "Operational CO2 change (%)", "Without OCP", "With OCP"]
         missing = [term for term in required if term not in pdf_text]
         if missing:
@@ -734,10 +728,10 @@ def main() -> None:
     if panel_hashes_before != panel_hashes_after:
         raise RuntimeError("A saved plot-data CSV changed during rendering")
     if preserved_hashes_before != preserved_hashes_after:
-        raise RuntimeError("An original Goal24 script or figure changed during rendering")
+        raise RuntimeError("A preserved source figure or script changed during rendering")
 
     print(json.dumps({
-        "goal": "Goal 24",
+        "goal": "environmental performance figure",
         "output_directory": str(OUT),
         "pdf": str(pdf_path),
         "png": str(png_path),
