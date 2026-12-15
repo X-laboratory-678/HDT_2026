@@ -33,7 +33,14 @@ python runs/g2/examples/G2/build_supplement.py
 
 The G2 reference outputs record a route length of 1,188.401691 km, five charging events, UEC of 2.525095615 CNY/km, 65.52 MW total rated charging power, and 26.21 MWh of station-side storage. The included route nodes and province-hour tariffs support the case workflow.
 
-For the 35-corridor OCP, prepare the isolated run tree with python prepare_run.py main35 --profile ocp, then run runs/main35/models/ocp/run_corrected_ocp.py. The post-charge capacity bound SOC[i] + q[i] <= Cap is active by default. The SOC-threshold baseline and demand-driven infrastructure sizing are separate modules.
+For the 35-corridor OCP:
+
+~~~sh
+python prepare_run.py main35 --profile ocp
+python runs/main35/models/ocp/run_corrected_ocp.py
+~~~
+
+The post-charge capacity bound SOC[i] + q[i] <= Cap is active by default. The SOC-threshold baseline and demand-driven infrastructure sizing are separate modules.
 
 ## Main results
 
