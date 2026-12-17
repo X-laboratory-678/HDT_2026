@@ -1,6 +1,6 @@
 system_component,coal_gasification_factor_31_2,hydropower_electrolysis_factor_7_1,source_evidence_and_scope
-Feedstock production,Included in the WTP framework,Not separately resolved for this pathway,The source describes feedstock production in its WTP framework; pathway-specific contribution is not separately itemized for hydropower electrolysis.
-Feedstock transport,Included in the WTP framework,Not separately resolved for this pathway,The source describes feedstock transport in its WTP framework; pathway-specific contribution is not separately itemized for hydropower electrolysis.
+Feedstock production,Included in the well-to-pump (WTP) framework,Not separately resolved for this pathway,The source describes feedstock production in its well-to-pump (WTP) framework; pathway-specific contribution is not separately itemized for hydropower electrolysis.
+Feedstock transport,Included in the well-to-pump (WTP) framework,Not separately resolved for this pathway,The source describes feedstock transport in its well-to-pump (WTP) framework; pathway-specific contribution is not separately itemized for hydropower electrolysis.
 Hydrogen production,Included: coal gasification,Included: water electrolysis powered by hydropower,Pathways are identified in the source methodology.
 Process electricity,Included,Included,Electricity use is represented in the hydrogen production pathway.
 Purification or separation,Process described; pathway-specific allocation not reported,Process described; pathway-specific allocation not reported,Source reports separation and an 89% recovery rate without detailing its allocation to each pathway.
@@ -10,7 +10,7 @@ Separate hydrogen storage,Not separately specified,Not separately specified,No s
 Road transport,Included,Included,Default case uses 20 MPa gaseous-hydrogen trucks and a 50 km production-to-refueling-station distance.
 Refueling-station compression,Not separately specified,Not separately specified,Transport-related compression does not establish a separate station-compression inventory.
 Precooling,Not separately specified,Not separately specified,No separate precooling inventory is reported for these factors.
-Terminal dispensing energy,Not separately specified,Not separately specified,"The WTP boundary is described, but dispensing energy is not separately itemized."
+Terminal dispensing energy,Not separately specified,Not separately specified,"The well-to-pump (WTP) boundary is described, but dispensing energy is not separately itemized."
 Hydrogen loss,Included as a 2% leakage assumption,Included as a 2% leakage assumption,Source leakage assumption.
 Production equipment and infrastructure,Not separately identified,Not separately identified,The supply-factor inventory does not separately identify production-equipment or infrastructure construction.
 Vehicle manufacture and use,Outside the supply-factor boundary,Outside the supply-factor boundary,These factors describe hydrogen supply; vehicle-cycle stages are treated separately.

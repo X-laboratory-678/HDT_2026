@@ -8,8 +8,8 @@ The Appendix C G2 case records a route length of 1,188.401691 km, five charging 
 
 The route-node file and province-hour tariffs are included at:
 
-- data/local/routes/g2京沪高速.csv
-- data/local/prices.csv
+- [data/local/routes/g2京沪高速.csv](../../data/local/routes/g2%E4%BA%AC%E6%B2%AA%E9%AB%98%E9%80%9F.csv)
+- [data/local/prices.csv](../../data/local/prices.csv)
 
 Prepare an isolated run directory and execute the vehicle and facility workflow from the repository root:
 
